@@ -6,6 +6,8 @@ This project is an interactive R Shiny dashboard designed to visualize and analy
 <p align="center">
   <img src="https://github.com/Levice085/mombasa_health_tracker/blob/main/dashboard_screenshot.png" alt="Mombasa Health tracker dashboard" width="800">
 </p>
+
+**[View the Live Interactive Dashboard](https://levice085.shinyapps.io/mombasa-health-tracker/)**
 ---
 
 ## Project Overview
