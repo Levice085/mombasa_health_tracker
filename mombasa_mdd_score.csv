@@ -1,0 +1,711 @@
+OBJECTID,Facility_N,Type,Owner,County,Sub_County,Division,Location,Sub_Locati,Constituen,Nearest_To,Latitude,Longitude,Subcounty,Year,Minimum_Dietary_Diversity_Score,Sample_Size,Population_Children_6_23_Months
+15,AAR Medical Services (Docks),Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.06012,39.66429,,,,,
+97,Afya Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Bamburi,KISAUNI,Bamburi,-4.00659,39.70123,Kisauni,2023.0,41.5,210.0,3010.0
+97,Afya Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Bamburi,KISAUNI,Bamburi,-4.00659,39.70123,Kisauni,2022.0,39.8,200.0,2950.0
+97,Afya Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Bamburi,KISAUNI,Bamburi,-4.00659,39.70123,Kisauni,2021.0,37.2,190.0,2890.0
+123,Afyafirst Medical Center,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Island,Tudor,Spark,MVITA,Majengo,-4.04277,39.66018,,,,,
+135,Aga Khan Hospital (Mombasa),Other Hospital,Private Enterprise (Institution),Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.07012,39.67003,,,,,
+161,AHF Soko Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Kongowea,-4.04153,39.68325,Kisauni,2023.0,41.5,210.0,3010.0
+161,AHF Soko Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Kongowea,-4.04153,39.68325,Kisauni,2022.0,39.8,200.0,2950.0
+161,AHF Soko Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Kongowea,-4.04153,39.68325,Kisauni,2021.0,37.2,190.0,2890.0
+186,Airport View Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02982,39.6125,Changamwe,2023.0,38.7,195.0,2890.0
+186,Airport View Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02982,39.6125,Changamwe,2022.0,36.5,185.0,2820.0
+186,Airport View Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02982,39.6125,Changamwe,2021.0,34.9,175.0,2750.0
+196,Akemo Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni, ,LIKONI,Mombasa,-4.08743,39.65945,Likoni,2023.0,47.8,280.0,3680.0
+196,Akemo Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni, ,LIKONI,Mombasa,-4.08743,39.65945,Likoni,2022.0,45.9,270.0,3620.0
+196,Akemo Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni, ,LIKONI,Mombasa,-4.08743,39.65945,Likoni,2021.0,43.6,260.0,3550.0
+212,Al Azhar Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Mvita,Island,Majengo,Guraya,MVITA, ,-4.05469,39.66462,,,,,
+213,Al Farooq Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Sega market - Mombasa,-4.04899,39.66513,,,,,
+217,Al Riyadh Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02498,39.62522,Changamwe,2023.0,38.7,195.0,2890.0
+217,Al Riyadh Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02498,39.62522,Changamwe,2022.0,36.5,185.0,2820.0
+217,Al Riyadh Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02498,39.62522,Changamwe,2021.0,34.9,175.0,2750.0
+218,Al-Agsa Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Mombasa,-4.04328,39.66141,,,,,
+226,Al-Bir Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Island,Tononoka,Tononoka,KISAUNI,Mombasa,-4.05228,39.67372,Kisauni,2023.0,41.5,210.0,3010.0
+226,Al-Bir Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Island,Tononoka,Tononoka,KISAUNI,Mombasa,-4.05228,39.67372,Kisauni,2022.0,39.8,200.0,2950.0
+226,Al-Bir Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Island,Tononoka,Tononoka,KISAUNI,Mombasa,-4.05228,39.67372,Kisauni,2021.0,37.2,190.0,2890.0
+227,Al-Bir Medical Centre (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Kwahola,CHANGAMWE,Mombasa,-4.03019,39.62144,Changamwe,2023.0,38.7,195.0,2890.0
+227,Al-Bir Medical Centre (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Kwahola,CHANGAMWE,Mombasa,-4.03019,39.62144,Changamwe,2022.0,36.5,185.0,2820.0
+227,Al-Bir Medical Centre (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Kwahola,CHANGAMWE,Mombasa,-4.03019,39.62144,Changamwe,2021.0,34.9,175.0,2750.0
+234,Al-Firdaus Health Care,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Majengo,-4.04535,39.66511,,,,,
+259,Alms House Dispensary,Dispensary,Local Authority,Mombasa,Mvita,Island,Tudor,Makande,MVITA,Majendo,-4.03733,39.65704,,,,,
+293,Amani Medical Clinic (Changamwe),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-3.99953,39.60588,Changamwe,2023.0,38.7,195.0,2890.0
+293,Amani Medical Clinic (Changamwe),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-3.99953,39.60588,Changamwe,2022.0,36.5,185.0,2820.0
+293,Amani Medical Clinic (Changamwe),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-3.99953,39.60588,Changamwe,2021.0,34.9,175.0,2750.0
+296,Amani Medical Clinic (Likoni),Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08961,39.65088,Likoni,2023.0,47.8,280.0,3680.0
+296,Amani Medical Clinic (Likoni),Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08961,39.65088,Likoni,2022.0,45.9,270.0,3620.0
+296,Amani Medical Clinic (Likoni),Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08961,39.65088,Likoni,2021.0,43.6,260.0,3550.0
+303,Amani VCT,VCT Centre (Stand-Alone),Non-Governmental Organizations,Mombasa,Kisauni,Kisauni, , ,KISAUNI, ,-4.06274,39.67241,Kisauni,2023.0,41.5,210.0,3010.0
+303,Amani VCT,VCT Centre (Stand-Alone),Non-Governmental Organizations,Mombasa,Kisauni,Kisauni, , ,KISAUNI, ,-4.06274,39.67241,Kisauni,2022.0,39.8,200.0,2950.0
+303,Amani VCT,VCT Centre (Stand-Alone),Non-Governmental Organizations,Mombasa,Kisauni,Kisauni, , ,KISAUNI, ,-4.06274,39.67241,Kisauni,2021.0,37.2,190.0,2890.0
+324,Amurt Health Centre (Likoni),Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.07765,39.65362,Likoni,2023.0,47.8,280.0,3680.0
+324,Amurt Health Centre (Likoni),Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.07765,39.65362,Likoni,2022.0,45.9,270.0,3620.0
+324,Amurt Health Centre (Likoni),Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.07765,39.65362,Likoni,2021.0,43.6,260.0,3550.0
+357,Ansar Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2023.0,38.7,195.0,2890.0
+357,Ansar Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2022.0,36.5,185.0,2820.0
+357,Ansar Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2021.0,34.9,175.0,2750.0
+418,Ashraf Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Mombasa,-4.06111,39.67204,,,,,
+445,Avenue Health Care,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.04906,39.67352,,,,,
+455,Axis Nursing Home,Nursing Home,Private Practice - General Practitioner,Mombasa,Mvita,Island,Tononoka,Bondeni,MVITA,Marikiti,-4.05815,39.67255,,,,,
+458,Azimio Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Tudor,Tudor,MVITA,Tudor Market,-4.03355,39.66053,,,,,
+472,Badri Medical Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Nyali,Kongowea,Kongowea,KISAUNI,Kongowea,-4.03605,39.69097,Kisauni,2023.0,41.5,210.0,3010.0
+472,Badri Medical Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Nyali,Kongowea,Kongowea,KISAUNI,Kongowea,-4.03605,39.69097,Kisauni,2022.0,39.8,200.0,2950.0
+472,Badri Medical Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Nyali,Kongowea,Kongowea,KISAUNI,Kongowea,-4.03605,39.69097,Kisauni,2021.0,37.2,190.0,2890.0
+473,Badria Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04235,39.68392,Kisauni,2023.0,41.5,210.0,3010.0
+473,Badria Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04235,39.68392,Kisauni,2022.0,39.8,200.0,2950.0
+473,Badria Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04235,39.68392,Kisauni,2021.0,37.2,190.0,2890.0
+477,Bahari Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08577,39.65958,Likoni,2023.0,47.8,280.0,3680.0
+477,Bahari Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08577,39.65958,Likoni,2022.0,45.9,270.0,3620.0
+477,Bahari Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08577,39.65958,Likoni,2021.0,43.6,260.0,3550.0
+490,Bakarani Community Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01513,39.69491,Kisauni,2023.0,41.5,210.0,3010.0
+490,Bakarani Community Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01513,39.69491,Kisauni,2022.0,39.8,200.0,2950.0
+490,Bakarani Community Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01513,39.69491,Kisauni,2021.0,37.2,190.0,2890.0
+491,Bakarani Maternity and Nursing Home,Nursing Home,Private Enterprise (Institution),Mombasa,Mvita,Island,Makupa,Majengo,MVITA,Majengo Market,-4.0516,39.66537,,,,,
+500,Ballore Africa Logistic Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01822,39.63202,Changamwe,2023.0,38.7,195.0,2890.0
+500,Ballore Africa Logistic Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01822,39.63202,Changamwe,2022.0,36.5,185.0,2820.0
+500,Ballore Africa Logistic Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01822,39.63202,Changamwe,2021.0,34.9,175.0,2750.0
+505,Bamburi Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00435,39.69335,Kisauni,2023.0,41.5,210.0,3010.0
+505,Bamburi Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00435,39.69335,Kisauni,2022.0,39.8,200.0,2950.0
+505,Bamburi Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00435,39.69335,Kisauni,2021.0,37.2,190.0,2890.0
+506,Bamburi Medicare,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Kongowea,-4.00329,39.6986,Kisauni,2023.0,41.5,210.0,3010.0
+506,Bamburi Medicare,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Kongowea,-4.00329,39.6986,Kisauni,2022.0,39.8,200.0,2950.0
+506,Bamburi Medicare,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Kongowea,-4.00329,39.6986,Kisauni,2021.0,37.2,190.0,2890.0
+516,Baobab Annex Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Junda,-4.02514,39.67699,Kisauni,2023.0,41.5,210.0,3010.0
+516,Baobab Annex Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Junda,-4.02514,39.67699,Kisauni,2022.0,39.8,200.0,2950.0
+516,Baobab Annex Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Junda,-4.02514,39.67699,Kisauni,2021.0,37.2,190.0,2890.0
+517,Baobab Clinic - Bamburi Cement,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Mtamboni,-3.96975,39.7061,Kisauni,2023.0,41.5,210.0,3010.0
+517,Baobab Clinic - Bamburi Cement,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Mtamboni,-3.96975,39.7061,Kisauni,2022.0,39.8,200.0,2950.0
+517,Baobab Clinic - Bamburi Cement,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Mtamboni,-3.96975,39.7061,Kisauni,2021.0,37.2,190.0,2890.0
+549,Baraka Medical Clinic (Vikwatani),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Vikwatani,-4.00513,39.68971,Kisauni,2023.0,41.5,210.0,3010.0
+549,Baraka Medical Clinic (Vikwatani),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Vikwatani,-4.00513,39.68971,Kisauni,2022.0,39.8,200.0,2950.0
+549,Baraka Medical Clinic (Vikwatani),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Vikwatani,-4.00513,39.68971,Kisauni,2021.0,37.2,190.0,2890.0
+575,Barsheba Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Barsheba,KISAUNI,Barsheba - Mombasa,-4.00313,39.71214,Kisauni,2023.0,41.5,210.0,3010.0
+575,Barsheba Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Barsheba,KISAUNI,Barsheba - Mombasa,-4.00313,39.71214,Kisauni,2022.0,39.8,200.0,2950.0
+575,Barsheba Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Barsheba,KISAUNI,Barsheba - Mombasa,-4.00313,39.71214,Kisauni,2021.0,37.2,190.0,2890.0
+596,Bay Leaf Health Center,Health Centre,Private Practice - General Practitioner,Mombasa,Mvita,Majengo,Majengo,Majengo,MVITA,Majengo,-4.04649,39.65783,,,,,
+620,Beta Medical & Skin Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Island,Tononoka,Bondeni,KISAUNI,Near Tawakali Bus Booking Office,-4.0523,39.6737,Kisauni,2023.0,41.5,210.0,3010.0
+620,Beta Medical & Skin Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Island,Tononoka,Bondeni,KISAUNI,Near Tawakali Bus Booking Office,-4.0523,39.6737,Kisauni,2022.0,39.8,200.0,2950.0
+620,Beta Medical & Skin Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Island,Tononoka,Bondeni,KISAUNI,Near Tawakali Bus Booking Office,-4.0523,39.6737,Kisauni,2021.0,37.2,190.0,2890.0
+705,Bokole CDF Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Changamwe,Airport,Bokole,CHANGAMWE,Mombasa,-4.01724,39.60873,Changamwe,2023.0,38.7,195.0,2890.0
+705,Bokole CDF Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Changamwe,Airport,Bokole,CHANGAMWE,Mombasa,-4.01724,39.60873,Changamwe,2022.0,36.5,185.0,2820.0
+705,Bokole CDF Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Changamwe,Airport,Bokole,CHANGAMWE,Mombasa,-4.01724,39.60873,Changamwe,2021.0,34.9,175.0,2750.0
+712,Bombolulu Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02185,39.70224,Kisauni,2023.0,41.5,210.0,3010.0
+712,Bombolulu Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02185,39.70224,Kisauni,2022.0,39.8,200.0,2950.0
+712,Bombolulu Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02185,39.70224,Kisauni,2021.0,37.2,190.0,2890.0
+717,Bomu Medical Centre (Likoni),Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.0936,39.64965,Likoni,2023.0,47.8,280.0,3680.0
+717,Bomu Medical Centre (Likoni),Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.0936,39.64965,Likoni,2022.0,45.9,270.0,3620.0
+717,Bomu Medical Centre (Likoni),Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.0936,39.64965,Likoni,2021.0,43.6,260.0,3550.0
+719,Bomu Medical Hospital (Changamwe),Other Hospital,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02745,39.61751,Changamwe,2023.0,38.7,195.0,2890.0
+719,Bomu Medical Hospital (Changamwe),Other Hospital,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02745,39.61751,Changamwe,2022.0,36.5,185.0,2820.0
+719,Bomu Medical Hospital (Changamwe),Other Hospital,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02745,39.61751,Changamwe,2021.0,34.9,175.0,2750.0
+720,Bona Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00269,39.69856,Kisauni,2023.0,41.5,210.0,3010.0
+720,Bona Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00269,39.69856,Kisauni,2022.0,39.8,200.0,2950.0
+720,Bona Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00269,39.69856,Kisauni,2021.0,37.2,190.0,2890.0
+736,Borabu Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Shanzu - Mombasa,-3.96966,39.73333,Kisauni,2023.0,41.5,210.0,3010.0
+736,Borabu Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Shanzu - Mombasa,-3.96966,39.73333,Kisauni,2022.0,39.8,200.0,2950.0
+736,Borabu Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Shanzu - Mombasa,-3.96966,39.73333,Kisauni,2021.0,37.2,190.0,2890.0
+874,California Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Longo,Shika adabu,Vyemani,LIKONI,Mombasa,-4.06605,39.60321,Likoni,2023.0,47.8,280.0,3680.0
+874,California Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Longo,Shika adabu,Vyemani,LIKONI,Mombasa,-4.06605,39.60321,Likoni,2022.0,45.9,270.0,3620.0
+874,California Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Longo,Shika adabu,Vyemani,LIKONI,Mombasa,-4.06605,39.60321,Likoni,2021.0,43.6,260.0,3550.0
+875,Calvary Family Health Care Centre,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Mshomoroni,-4.00886,39.68499,Kisauni,2023.0,41.5,210.0,3010.0
+875,Calvary Family Health Care Centre,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Mshomoroni,-4.00886,39.68499,Kisauni,2022.0,39.8,200.0,2950.0
+875,Calvary Family Health Care Centre,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Mshomoroni,-4.00886,39.68499,Kisauni,2021.0,37.2,190.0,2890.0
+879,Camp David Medical Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.01996,39.62078,Changamwe,2023.0,38.7,195.0,2890.0
+879,Camp David Medical Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.01996,39.62078,Changamwe,2022.0,36.5,185.0,2820.0
+879,Camp David Medical Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.01996,39.62078,Changamwe,2021.0,34.9,175.0,2750.0
+885,Canaan Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Mungusi,CHANGAMWE,Mombasa,-4.00235,39.58328,Changamwe,2023.0,38.7,195.0,2890.0
+885,Canaan Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Mungusi,CHANGAMWE,Mombasa,-4.00235,39.58328,Changamwe,2022.0,36.5,185.0,2820.0
+885,Canaan Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Mungusi,CHANGAMWE,Mombasa,-4.00235,39.58328,Changamwe,2021.0,34.9,175.0,2750.0
+897,Catholic Archdiocese of Mombasa CHBC & AIDS Relief,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Kisauni,Kisauni,Bamburi,Bombolulu,KISAUNI,Bombolulu,-4.01925,39.70141,Kisauni,2023.0,41.5,210.0,3010.0
+897,Catholic Archdiocese of Mombasa CHBC & AIDS Relief,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Kisauni,Kisauni,Bamburi,Bombolulu,KISAUNI,Bombolulu,-4.01925,39.70141,Kisauni,2022.0,39.8,200.0,2950.0
+897,Catholic Archdiocese of Mombasa CHBC & AIDS Relief,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Kisauni,Kisauni,Bamburi,Bombolulu,KISAUNI,Bombolulu,-4.01925,39.70141,Kisauni,2021.0,37.2,190.0,2890.0
+910,Cdc Ganjoni Dispensary,Dispensary,Local Authority,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.06398,39.66609,,,,,
+921,Central Medical Clinic and Labaratory (Changamwe),Medical Clinic,Private Practice - Unspecified,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03155,39.62634,Changamwe,2023.0,38.7,195.0,2890.0
+921,Central Medical Clinic and Labaratory (Changamwe),Medical Clinic,Private Practice - Unspecified,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03155,39.62634,Changamwe,2022.0,36.5,185.0,2820.0
+921,Central Medical Clinic and Labaratory (Changamwe),Medical Clinic,Private Practice - Unspecified,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03155,39.62634,Changamwe,2021.0,34.9,175.0,2750.0
+932,Chaani (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03181,39.62725,Changamwe,2023.0,38.7,195.0,2890.0
+932,Chaani (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03181,39.62725,Changamwe,2022.0,36.5,185.0,2820.0
+932,Chaani (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03181,39.62725,Changamwe,2021.0,34.9,175.0,2750.0
+951,Changamwe Maternity,Maternity Home,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz, ,CHANGAMWE,Mombasa,-4.02775,39.61286,Changamwe,2023.0,38.7,195.0,2890.0
+951,Changamwe Maternity,Maternity Home,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz, ,CHANGAMWE,Mombasa,-4.02775,39.61286,Changamwe,2022.0,36.5,185.0,2820.0
+951,Changamwe Maternity,Maternity Home,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz, ,CHANGAMWE,Mombasa,-4.02775,39.61286,Changamwe,2021.0,34.9,175.0,2750.0
+1217,Coast Province General Hospital,Provincial General Hospital,Ministry of Health,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Mombasa,-4.02796,39.68619,,,,,
+1228,Community Medical Centre (Kongowea),Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04246,39.68632,Kisauni,2023.0,41.5,210.0,3010.0
+1228,Community Medical Centre (Kongowea),Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04246,39.68632,Kisauni,2022.0,39.8,200.0,2950.0
+1228,Community Medical Centre (Kongowea),Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04246,39.68632,Kisauni,2021.0,37.2,190.0,2890.0
+1250,Corner Chaani Medical Clinic,Medical Clinic,Other Faith Based,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.02842,39.62609,Changamwe,2023.0,38.7,195.0,2890.0
+1250,Corner Chaani Medical Clinic,Medical Clinic,Other Faith Based,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.02842,39.62609,Changamwe,2022.0,36.5,185.0,2820.0
+1250,Corner Chaani Medical Clinic,Medical Clinic,Other Faith Based,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.02842,39.62609,Changamwe,2021.0,34.9,175.0,2750.0
+1253,Corner Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.00134,39.6853,Kisauni,2023.0,41.5,210.0,3010.0
+1253,Corner Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.00134,39.6853,Kisauni,2022.0,39.8,200.0,2950.0
+1253,Corner Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.00134,39.6853,Kisauni,2021.0,37.2,190.0,2890.0
+1285,Crystal Medical Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04375,39.68264,Kisauni,2023.0,41.5,210.0,3010.0
+1285,Crystal Medical Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04375,39.68264,Kisauni,2022.0,39.8,200.0,2950.0
+1285,Crystal Medical Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04375,39.68264,Kisauni,2021.0,37.2,190.0,2890.0
+1309,Dakarh Medical Services,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Timbwani,Bofu,LIKONI,Mombasa,-4.08398,39.66233,Likoni,2023.0,47.8,280.0,3680.0
+1309,Dakarh Medical Services,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Timbwani,Bofu,LIKONI,Mombasa,-4.08398,39.66233,Likoni,2022.0,45.9,270.0,3620.0
+1309,Dakarh Medical Services,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Timbwani,Bofu,LIKONI,Mombasa,-4.08398,39.66233,Likoni,2021.0,43.6,260.0,3550.0
+1334,Darajani Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Kiembeni,KISAUNI,Bamburi,-3.99792,39.70234,Kisauni,2023.0,41.5,210.0,3010.0
+1334,Darajani Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Kiembeni,KISAUNI,Bamburi,-3.99792,39.70234,Kisauni,2022.0,39.8,200.0,2950.0
+1334,Darajani Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Kiembeni,KISAUNI,Bamburi,-3.99792,39.70234,Kisauni,2021.0,37.2,190.0,2890.0
+1418,Dr Aa Kibwana Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Mombasa,-4.04562,39.6684,,,,,
+1423,Dr Ambeva Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.0496,39.67352,,,,,
+1426,Dr Awimbo E Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06156,39.66464,,,,,
+1433,Dr Chamia Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06385,39.67359,,,,,
+1436,Dr Dhanji Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Mombasa,-4.03316,39.66094,,,,,
+1437,Dr Dhutia Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03576,39.66257,Kisauni,2023.0,41.5,210.0,3010.0
+1437,Dr Dhutia Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03576,39.66257,Kisauni,2022.0,39.8,200.0,2950.0
+1437,Dr Dhutia Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03576,39.66257,Kisauni,2021.0,37.2,190.0,2890.0
+1449,Dr Gathuo Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1452,Dr Gikandi Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1453,Dr Gitah Shah Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1454,Dr Gupta Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06498,39.68036,,,,,
+1455,Dr Hassannali Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06498,39.68036,,,,,
+1461,Dr J B Wasuna,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06385,39.67359,,,,,
+1467,Dr K K Vora Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06498,39.68036,,,,,
+1468,Dr Kaguta Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1470,Dr Kamande Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06385,39.67359,,,,,
+1471,Dr Kandwalla Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06498,39.68036,,,,,
+1475,Dr Karima Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06901,39.67121,,,,,
+1478,Dr Kariuki R F Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06347,39.67335,,,,,
+1490,Dr Kirash Shah Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1491,Dr Kirima Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06498,39.67121,,,,,
+1502,Dr Mahero Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1507,Dr Marami Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1511,Dr Miyalla Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1531,Dr N Mwangome Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1534,Dr Nahif Maamry Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.06503,39.6591,,,,,
+1550,Dr Okanga J B O,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1559,Dr Rati S Shah,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Mombasa,-4.04926,39.66357,,,,,
+1561,Dr Safdar S Saeed Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Island,Old Town,Bondeni,MVITA,Mombasa,-4.05432,39.67293,,,,,
+1564,Dr Sharma Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.02795,39.6749,,,,,
+1566,Dr Sheth Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.04906,39.67352,,,,,
+1567,Dr Sirdesh Jari Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06901,39.6749,,,,,
+1574,Dr Varinder Sinun Sur Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06901,39.67121,,,,,
+1581,Dr Yossa Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06498,39.68036,,,,,
+1584,Dr Zainab Essajee,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Island,Mwembe Tayari,Guraya,MVITA,Majengo Market,-4.05467,39.6696,,,,,
+1585,Dr. Sangani's Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Mvita,Majengo,Majengo,MVITA,Majengo,-4.04984,39.65772,,,,,
+1594,Drop In Service Centre,Medical Clinic,Non-Governmental Organizations,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mwembe Tayari,-4.06221,39.66703,,,,,
+1651,Eclipse Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Kwa Buro,-4.0126,39.70926,Kisauni,2023.0,41.5,210.0,3010.0
+1651,Eclipse Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Kwa Buro,-4.0126,39.70926,Kisauni,2022.0,39.8,200.0,2950.0
+1651,Eclipse Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Kwa Buro,-4.0126,39.70926,Kisauni,2021.0,37.2,190.0,2890.0
+1936,Family Health Options Kenya (FHOK) Mombasa,Dispensary,Non-Governmental Organizations,Mombasa,Mvita,Island,Mwembe Tayari,Mwembe Tayari,MVITA,Mombasa,-4.06221,39.67152,,,,,
+1942,Family Medical Centre (Kisauni),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Frere Town,KISAUNI,Mombasa,-4.02509,39.68749,Kisauni,2023.0,41.5,210.0,3010.0
+1942,Family Medical Centre (Kisauni),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Frere Town,KISAUNI,Mombasa,-4.02509,39.68749,Kisauni,2022.0,39.8,200.0,2950.0
+1942,Family Medical Centre (Kisauni),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Frere Town,KISAUNI,Mombasa,-4.02509,39.68749,Kisauni,2021.0,37.2,190.0,2890.0
+1944,Family Medical Centre (Mombasa),Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Mombasa,-4.05089,39.65412,,,,,
+1997,Freedom Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bomani,LIKONI,Mombasa,-4.08683,39.65277,Likoni,2023.0,47.8,280.0,3680.0
+1997,Freedom Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bomani,LIKONI,Mombasa,-4.08683,39.65277,Likoni,2022.0,45.9,270.0,3620.0
+1997,Freedom Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bomani,LIKONI,Mombasa,-4.08683,39.65277,Likoni,2021.0,43.6,260.0,3550.0
+2008,Frontline Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02283,39.62131,Changamwe,2023.0,38.7,195.0,2890.0
+2008,Frontline Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02283,39.62131,Changamwe,2022.0,36.5,185.0,2820.0
+2008,Frontline Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02283,39.62131,Changamwe,2021.0,34.9,175.0,2750.0
+2053,Gama Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01602,39.69207,Kisauni,2023.0,41.5,210.0,3010.0
+2053,Gama Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01602,39.69207,Kisauni,2022.0,39.8,200.0,2950.0
+2053,Gama Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01602,39.69207,Kisauni,2021.0,37.2,190.0,2890.0
+2136,Geca Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08982,39.65065,Likoni,2023.0,47.8,280.0,3680.0
+2136,Geca Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08982,39.65065,Likoni,2022.0,45.9,270.0,3620.0
+2136,Geca Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08982,39.65065,Likoni,2021.0,43.6,260.0,3550.0
+2153,Genesis Medicare,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01146,39.69423,Kisauni,2023.0,41.5,210.0,3010.0
+2153,Genesis Medicare,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01146,39.69423,Kisauni,2022.0,39.8,200.0,2950.0
+2153,Genesis Medicare,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01146,39.69423,Kisauni,2021.0,37.2,190.0,2890.0
+2161,Gertrudes Children Hospital,Medical Centre,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,kongowea market,-4.0322,39.71182,Kisauni,2023.0,41.5,210.0,3010.0
+2161,Gertrudes Children Hospital,Medical Centre,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,kongowea market,-4.0322,39.71182,Kisauni,2022.0,39.8,200.0,2950.0
+2161,Gertrudes Children Hospital,Medical Centre,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,kongowea market,-4.0322,39.71182,Kisauni,2021.0,37.2,190.0,2890.0
+2211,Gift Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03601,39.6296,Changamwe,2023.0,38.7,195.0,2890.0
+2211,Gift Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03601,39.6296,Changamwe,2022.0,36.5,185.0,2820.0
+2211,Gift Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03601,39.6296,Changamwe,2021.0,34.9,175.0,2750.0
+2362,Golden Gates Hospital,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Mvita,Island,Majengo,Kingorani,MVITA,Majengo,-4.05007,39.66044,,,,,
+2390,Gorofani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08961,39.65088,Likoni,2023.0,47.8,280.0,3680.0
+2390,Gorofani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08961,39.65088,Likoni,2022.0,45.9,270.0,3620.0
+2390,Gorofani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.08961,39.65088,Likoni,2021.0,43.6,260.0,3550.0
+2443,Gurunanak Medical Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Mvita,Shimanzi,Shimanzi,MVITA,Majengo Market,-4.04239,39.65404,,,,,
+2488,Health Source Medical Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Nyali,Kongowea,Maweni,KISAUNI,Kongowea,-4.03215,39.7118,Kisauni,2023.0,41.5,210.0,3010.0
+2488,Health Source Medical Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Nyali,Kongowea,Maweni,KISAUNI,Kongowea,-4.03215,39.7118,Kisauni,2022.0,39.8,200.0,2950.0
+2488,Health Source Medical Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Nyali,Kongowea,Maweni,KISAUNI,Kongowea,-4.03215,39.7118,Kisauni,2021.0,37.2,190.0,2890.0
+2497,Hekima Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01735,39.68485,Kisauni,2023.0,41.5,210.0,3010.0
+2497,Hekima Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01735,39.68485,Kisauni,2022.0,39.8,200.0,2950.0
+2497,Hekima Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01735,39.68485,Kisauni,2021.0,37.2,190.0,2890.0
+2508,Heri Medical Cilinic Bombolulu,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Kongowea,-4.02573,39.69827,Kisauni,2023.0,41.5,210.0,3010.0
+2508,Heri Medical Cilinic Bombolulu,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Kongowea,-4.02573,39.69827,Kisauni,2022.0,39.8,200.0,2950.0
+2508,Heri Medical Cilinic Bombolulu,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Kongowea,-4.02573,39.69827,Kisauni,2021.0,37.2,190.0,2890.0
+2520,Highrise Medical Services,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Bamburi,-4.00463,39.71152,Kisauni,2023.0,41.5,210.0,3010.0
+2520,Highrise Medical Services,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Bamburi,-4.00463,39.71152,Kisauni,2022.0,39.8,200.0,2950.0
+2520,Highrise Medical Services,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Bamburi,-4.00463,39.71152,Kisauni,2021.0,37.2,190.0,2890.0
+2579,Hope Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2023.0,38.7,195.0,2890.0
+2579,Hope Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2022.0,36.5,185.0,2820.0
+2579,Hope Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2021.0,34.9,175.0,2750.0
+2623,Huruma Medical Clinic (Changamwe),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Changamwe,Portreitz,CHANGAMWE,Mombasa,-4.02042,39.60765,Changamwe,2023.0,38.7,195.0,2890.0
+2623,Huruma Medical Clinic (Changamwe),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Changamwe,Portreitz,CHANGAMWE,Mombasa,-4.02042,39.60765,Changamwe,2022.0,36.5,185.0,2820.0
+2623,Huruma Medical Clinic (Changamwe),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Changamwe,Portreitz,CHANGAMWE,Mombasa,-4.02042,39.60765,Changamwe,2021.0,34.9,175.0,2750.0
+2900,Jadi Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Birikani,Bangladesh,CHANGAMWE,Mombasa,-4.01887,39.63254,Changamwe,2023.0,38.7,195.0,2890.0
+2900,Jadi Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Birikani,Bangladesh,CHANGAMWE,Mombasa,-4.01887,39.63254,Changamwe,2022.0,36.5,185.0,2820.0
+2900,Jadi Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Birikani,Bangladesh,CHANGAMWE,Mombasa,-4.01887,39.63254,Changamwe,2021.0,34.9,175.0,2750.0
+2901,Jaffery Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Old Town,Mji Wa Kale,MVITA,Mombasa,-4.05929,39.67626,,,,,
+2912,Jambo Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.03867,39.6894,Kisauni,2023.0,41.5,210.0,3010.0
+2912,Jambo Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.03867,39.6894,Kisauni,2022.0,39.8,200.0,2950.0
+2912,Jambo Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.03867,39.6894,Kisauni,2021.0,37.2,190.0,2890.0
+2915,Jamhuri Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01392,39.6208,Changamwe,2023.0,38.7,195.0,2890.0
+2915,Jamhuri Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01392,39.6208,Changamwe,2022.0,36.5,185.0,2820.0
+2915,Jamhuri Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01392,39.6208,Changamwe,2021.0,34.9,175.0,2750.0
+2924,Jamii Health Care Clinic (Kisauni),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Island,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03037,39.68441,Kisauni,2023.0,41.5,210.0,3010.0
+2924,Jamii Health Care Clinic (Kisauni),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Island,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03037,39.68441,Kisauni,2022.0,39.8,200.0,2950.0
+2924,Jamii Health Care Clinic (Kisauni),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Island,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03037,39.68441,Kisauni,2021.0,37.2,190.0,2890.0
+2970,Jericho Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04284,39.68553,Kisauni,2023.0,41.5,210.0,3010.0
+2970,Jericho Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04284,39.68553,Kisauni,2022.0,39.8,200.0,2950.0
+2970,Jericho Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04284,39.68553,Kisauni,2021.0,37.2,190.0,2890.0
+2991,Jocham Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Ekengeleni - Mombasa,-4.03672,39.68148,Kisauni,2023.0,41.5,210.0,3010.0
+2991,Jocham Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Ekengeleni - Mombasa,-4.03672,39.68148,Kisauni,2022.0,39.8,200.0,2950.0
+2991,Jocham Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Ekengeleni - Mombasa,-4.03672,39.68148,Kisauni,2021.0,37.2,190.0,2890.0
+2995,Joint Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08925,39.6587,Likoni,2023.0,47.8,280.0,3680.0
+2995,Joint Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08925,39.6587,Likoni,2022.0,45.9,270.0,3620.0
+2995,Joint Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08925,39.6587,Likoni,2021.0,43.6,260.0,3550.0
+2998,Jomvu Kuu (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.00512,39.59837,Changamwe,2023.0,38.7,195.0,2890.0
+2998,Jomvu Kuu (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.00512,39.59837,Changamwe,2022.0,36.5,185.0,2820.0
+2998,Jomvu Kuu (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.00512,39.59837,Changamwe,2021.0,34.9,175.0,2750.0
+2999,Jomvu Model Health Centre,Health Centre,Ministry of Health,Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.00449,39.59929,Changamwe,2023.0,38.7,195.0,2890.0
+2999,Jomvu Model Health Centre,Health Centre,Ministry of Health,Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.00449,39.59929,Changamwe,2022.0,36.5,185.0,2820.0
+2999,Jomvu Model Health Centre,Health Centre,Ministry of Health,Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.00449,39.59929,Changamwe,2021.0,34.9,175.0,2750.0
+3000,Jomvu Wellness Centre,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Jomvu,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00917,39.58981,Changamwe,2023.0,38.7,195.0,2890.0
+3000,Jomvu Wellness Centre,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Jomvu,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00917,39.58981,Changamwe,2022.0,36.5,185.0,2820.0
+3000,Jomvu Wellness Centre,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Jomvu,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00917,39.58981,Changamwe,2021.0,34.9,175.0,2750.0
+3005,Jordan Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Bamburi - Mombasa,-4.01138,39.69408,Kisauni,2023.0,41.5,210.0,3010.0
+3005,Jordan Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Bamburi - Mombasa,-4.01138,39.69408,Kisauni,2022.0,39.8,200.0,2950.0
+3005,Jordan Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Bamburi - Mombasa,-4.01138,39.69408,Kisauni,2021.0,37.2,190.0,2890.0
+3024,Joy Medical Clinic (Changamwe),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Kwa Shee,CHANGAMWE,Mombasa,-4.00203,39.62966,Changamwe,2023.0,38.7,195.0,2890.0
+3024,Joy Medical Clinic (Changamwe),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Kwa Shee,CHANGAMWE,Mombasa,-4.00203,39.62966,Changamwe,2022.0,36.5,185.0,2820.0
+3024,Joy Medical Clinic (Changamwe),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Kwa Shee,CHANGAMWE,Mombasa,-4.00203,39.62966,Changamwe,2021.0,34.9,175.0,2750.0
+3040,Judy Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.01022,39.60388,Changamwe,2023.0,38.7,195.0,2890.0
+3040,Judy Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.01022,39.60388,Changamwe,2022.0,36.5,185.0,2820.0
+3040,Judy Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-4.01022,39.60388,Changamwe,2021.0,34.9,175.0,2750.0
+3047,Junda Dispensary,Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Kisauni,Magogoni,KISAUNI,Kongowea,-4.04025,39.67095,Kisauni,2023.0,41.5,210.0,3010.0
+3047,Junda Dispensary,Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Kisauni,Magogoni,KISAUNI,Kongowea,-4.04025,39.67095,Kisauni,2022.0,39.8,200.0,2950.0
+3047,Junda Dispensary,Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Kisauni,Magogoni,KISAUNI,Kongowea,-4.04025,39.67095,Kisauni,2021.0,37.2,190.0,2890.0
+3136,Kaderboy Medical Clinic (Old Town),Dispensary,Local Authority,Mombasa,Mvita,Island,Old Town,Makadara,MVITA,Mombasa,-4.06217,39.67344,,,,,
+3182,Kahada Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.00502,39.5794,Changamwe,2023.0,38.7,195.0,2890.0
+3182,Kahada Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.00502,39.5794,Changamwe,2022.0,36.5,185.0,2820.0
+3182,Kahada Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.00502,39.5794,Changamwe,2021.0,34.9,175.0,2750.0
+3231,Kajabdar Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Timbwani,Timbwani,LIKONI,Mombasa,-4.107,39.64363,Likoni,2023.0,47.8,280.0,3680.0
+3231,Kajabdar Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Timbwani,Timbwani,LIKONI,Mombasa,-4.107,39.64363,Likoni,2022.0,45.9,270.0,3620.0
+3231,Kajabdar Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Timbwani,Timbwani,LIKONI,Mombasa,-4.107,39.64363,Likoni,2021.0,43.6,260.0,3550.0
+4006,Kenya Ports Authority Staff Clinic,Medical Clinic,Parastatal,Mombasa,Mvita,Mvita,Shimanzi,Shimanzi,MVITA, ,-4.05002,39.65028,,,,,
+4015,Kenyatta University Health Unit Mombasa Campus,Dispensary,State Coorporation,Mombasa,Mvita,Island,Makadara,Old Town,MVITA,Treasury square - Centrall Bank of Kenya,-4.063,39.67632,,,,,
+4228,Kibokoni Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Old Town,Mji Wa Kale,MVITA,Mombasa,-4.0607,39.67717,,,,,
+4259,Kiembeni Community,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-3.99142,39.69938,Kisauni,2023.0,41.5,210.0,3010.0
+4259,Kiembeni Community,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-3.99142,39.69938,Kisauni,2022.0,39.8,200.0,2950.0
+4259,Kiembeni Community,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-3.99142,39.69938,Kisauni,2021.0,37.2,190.0,2890.0
+4260,Kiembeni Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi-Kiembeni,-3.99842,39.7002,Kisauni,2023.0,41.5,210.0,3010.0
+4260,Kiembeni Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi-Kiembeni,-3.99842,39.7002,Kisauni,2022.0,39.8,200.0,2950.0
+4260,Kiembeni Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi-Kiembeni,-3.99842,39.7002,Kisauni,2021.0,37.2,190.0,2890.0
+4439,Kingorani Community Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Majengo,-4.04339,39.660851,,,,,
+4440,King'orani Prison Dispensary,Dispensary,Ministry of Health,Mombasa,Mvita,Island,Majengo,King'Orani,MVITA,Mombasa,-4.05252,39.65755,,,,,
+4444,Kingstone Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08559,39.6617,Likoni,2023.0,47.8,280.0,3680.0
+4444,Kingstone Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08559,39.6617,Likoni,2022.0,45.9,270.0,3620.0
+4444,Kingstone Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.08559,39.6617,Likoni,2021.0,43.6,260.0,3550.0
+4608,Kisauni Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Kisauni,Frere Town,KISAUNI,Near Frere Town Primary School,-4.02601,39.69393,Kisauni,2023.0,41.5,210.0,3010.0
+4608,Kisauni Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Kisauni,Frere Town,KISAUNI,Near Frere Town Primary School,-4.02601,39.69393,Kisauni,2022.0,39.8,200.0,2950.0
+4608,Kisauni Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Kisauni,Frere Town,KISAUNI,Near Frere Town Primary School,-4.02601,39.69393,Kisauni,2021.0,37.2,190.0,2890.0
+4609,Kisauni Drop In VCT,VCT Centre (Stand-Alone),Non-Governmental Organizations,Mombasa,Kisauni,Kisauni, , ,KISAUNI, ,-4.02369,39.68734,Kisauni,2023.0,41.5,210.0,3010.0
+4609,Kisauni Drop In VCT,VCT Centre (Stand-Alone),Non-Governmental Organizations,Mombasa,Kisauni,Kisauni, , ,KISAUNI, ,-4.02369,39.68734,Kisauni,2022.0,39.8,200.0,2950.0
+4609,Kisauni Drop In VCT,VCT Centre (Stand-Alone),Non-Governmental Organizations,Mombasa,Kisauni,Kisauni, , ,KISAUNI, ,-4.02369,39.68734,Kisauni,2021.0,37.2,190.0,2890.0
+4634,Kisimani Health Services,Health Centre,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.02609,39.6956,Kisauni,2023.0,41.5,210.0,3010.0
+4634,Kisimani Health Services,Health Centre,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.02609,39.6956,Kisauni,2022.0,39.8,200.0,2950.0
+4634,Kisimani Health Services,Health Centre,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.02609,39.6956,Kisauni,2021.0,37.2,190.0,2890.0
+4635,Kisiwani VCT,VCT Centre (Stand-Alone),Other Faith Based,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Mwembe Tayari,-4.04794,39.66779,,,,,
+4759,Kmtc Mombasa Students Clinic,Medical Clinic,Ministry of Health,Mombasa,Mvita,Island,Tononoka,Tononoka,KISAUNI,Coast Provincial General Hospital,-4.04768,39.67279,,,,,
+4835,Kongowea Health Centre,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04135,39.68408,Kisauni,2023.0,41.5,210.0,3010.0
+4835,Kongowea Health Centre,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04135,39.68408,Kisauni,2022.0,39.8,200.0,2950.0
+4835,Kongowea Health Centre,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04135,39.68408,Kisauni,2021.0,37.2,190.0,2890.0
+4836,Kongowea Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.0397,39.68,Kisauni,2023.0,41.5,210.0,3010.0
+4836,Kongowea Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.0397,39.68,Kisauni,2022.0,39.8,200.0,2950.0
+4836,Kongowea Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.0397,39.68,Kisauni,2021.0,37.2,190.0,2890.0
+4910,Kuze Health Care,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Old Town,Mji Wa Kale,MVITA,Mombasa,-4.05583,39.67495,,,,,
+4993,Labline Healthcare,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI, ,-4.00349,39.7104,Kisauni,2023.0,41.5,210.0,3010.0
+4993,Labline Healthcare,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI, ,-4.00349,39.7104,Kisauni,2022.0,39.8,200.0,2950.0
+4993,Labline Healthcare,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI, ,-4.00349,39.7104,Kisauni,2021.0,37.2,190.0,2890.0
+4999,Lady Grigg Maternity Hospital (CPGH),Other Hospital,Ministry of Health,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Mombasa,-4.06313,39.65735,,,,,
+5050,Latulla Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Birikani,CHANGAMWE,Mombasa,-4.00318,39.63025,Changamwe,2023.0,38.7,195.0,2890.0
+5050,Latulla Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Birikani,CHANGAMWE,Mombasa,-4.00318,39.63025,Changamwe,2022.0,36.5,185.0,2820.0
+5050,Latulla Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Birikani,CHANGAMWE,Mombasa,-4.00318,39.63025,Changamwe,2021.0,34.9,175.0,2750.0
+5099,Levice Medical Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Kongowea,-4.03784,39.68696,Kisauni,2023.0,41.5,210.0,3010.0
+5099,Levice Medical Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Kongowea,-4.03784,39.68696,Kisauni,2022.0,39.8,200.0,2950.0
+5099,Levice Medical Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Kongowea,-4.03784,39.68696,Kisauni,2021.0,37.2,190.0,2890.0
+5118,LIFOG Medical Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Bamburi,Shanzu,Majaoni,KISAUNI,Shanzu,-3.96667,39.71356,Kisauni,2023.0,41.5,210.0,3010.0
+5118,LIFOG Medical Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Bamburi,Shanzu,Majaoni,KISAUNI,Shanzu,-3.96667,39.71356,Kisauni,2022.0,39.8,200.0,2950.0
+5118,LIFOG Medical Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Bamburi,Shanzu,Majaoni,KISAUNI,Shanzu,-3.96667,39.71356,Kisauni,2021.0,37.2,190.0,2890.0
+5121,Light For Christ Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Mombasa,-4.04562,39.6684,,,,,
+5130,Likoni Catholic Dispensary,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Likoni,Likoni,Mwenza,Shikaadabu,LIKONI,Mombasa,-4.0992,39.64575,Likoni,2023.0,47.8,280.0,3680.0
+5130,Likoni Catholic Dispensary,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Likoni,Likoni,Mwenza,Shikaadabu,LIKONI,Mombasa,-4.0992,39.64575,Likoni,2022.0,45.9,270.0,3620.0
+5130,Likoni Catholic Dispensary,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Likoni,Likoni,Mwenza,Shikaadabu,LIKONI,Mombasa,-4.0992,39.64575,Likoni,2021.0,43.6,260.0,3550.0
+5131,Likoni District Hospital,District Hospital,Ministry of Health,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.03626,39.62066,Likoni,2023.0,47.8,280.0,3680.0
+5131,Likoni District Hospital,District Hospital,Ministry of Health,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.03626,39.62066,Likoni,2022.0,45.9,270.0,3620.0
+5131,Likoni District Hospital,District Hospital,Ministry of Health,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.03626,39.62066,Likoni,2021.0,43.6,260.0,3550.0
+5132,Likoni HIV Resource Centre,VCT Centre (Stand-Alone),Private Practice - Unspecified,Mombasa,Likoni,Longo, , ,LIKONI,Mombasa,-4.09783,39.63924,Likoni,2023.0,47.8,280.0,3680.0
+5132,Likoni HIV Resource Centre,VCT Centre (Stand-Alone),Private Practice - Unspecified,Mombasa,Likoni,Longo, , ,LIKONI,Mombasa,-4.09783,39.63924,Likoni,2022.0,45.9,270.0,3620.0
+5132,Likoni HIV Resource Centre,VCT Centre (Stand-Alone),Private Practice - Unspecified,Mombasa,Likoni,Longo, , ,LIKONI,Mombasa,-4.09783,39.63924,Likoni,2021.0,43.6,260.0,3550.0
+5136,Lilongwe Community Health Care,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Changamwe,Changamwe,Chaani,Lilongwe,CHANGAMWE,Mombasa,-4.03415,39.60193,Changamwe,2023.0,38.7,195.0,2890.0
+5136,Lilongwe Community Health Care,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Changamwe,Changamwe,Chaani,Lilongwe,CHANGAMWE,Mombasa,-4.03415,39.60193,Changamwe,2022.0,36.5,185.0,2820.0
+5136,Lilongwe Community Health Care,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Changamwe,Changamwe,Chaani,Lilongwe,CHANGAMWE,Mombasa,-4.03415,39.60193,Changamwe,2021.0,34.9,175.0,2750.0
+5257,Lovic Dermacare Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Changamwe,Chaani,CHANGAMWE,Mombasa,-4.01807,39.62155,Changamwe,2023.0,38.7,195.0,2890.0
+5257,Lovic Dermacare Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Changamwe,Chaani,CHANGAMWE,Mombasa,-4.01807,39.62155,Changamwe,2022.0,36.5,185.0,2820.0
+5257,Lovic Dermacare Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Changamwe,Chaani,CHANGAMWE,Mombasa,-4.01807,39.62155,Changamwe,2021.0,34.9,175.0,2750.0
+5281,Lukim Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi Stage,-4.00098,39.70008,Kisauni,2023.0,41.5,210.0,3010.0
+5281,Lukim Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi Stage,-4.00098,39.70008,Kisauni,2022.0,39.8,200.0,2950.0
+5281,Lukim Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi Stage,-4.00098,39.70008,Kisauni,2021.0,37.2,190.0,2890.0
+5356,Mackinnon Medical Clinic,Medical Centre,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Timbwani,LIKONI,Mombasa,-4.08619,39.66458,Likoni,2023.0,47.8,280.0,3680.0
+5356,Mackinnon Medical Clinic,Medical Centre,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Timbwani,LIKONI,Mombasa,-4.08619,39.66458,Likoni,2022.0,45.9,270.0,3620.0
+5356,Mackinnon Medical Clinic,Medical Centre,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Timbwani,LIKONI,Mombasa,-4.08619,39.66458,Likoni,2021.0,43.6,260.0,3550.0
+5391,Magongo (MCM) Dispensary,Health Centre,Local Authority,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.0246,39.62493,Changamwe,2023.0,38.7,195.0,2890.0
+5391,Magongo (MCM) Dispensary,Health Centre,Local Authority,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.0246,39.62493,Changamwe,2022.0,36.5,185.0,2820.0
+5391,Magongo (MCM) Dispensary,Health Centre,Local Authority,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.0246,39.62493,Changamwe,2021.0,34.9,175.0,2750.0
+5423,Mainland Health Centre (Changamwe),Health Centre,Private Practice - Unspecified,Mombasa,Changamwe,Changamwe,Changamwe,Magongo,CHANGAMWE,Mombasa,-4.03523,39.62078,Changamwe,2023.0,38.7,195.0,2890.0
+5423,Mainland Health Centre (Changamwe),Health Centre,Private Practice - Unspecified,Mombasa,Changamwe,Changamwe,Changamwe,Magongo,CHANGAMWE,Mombasa,-4.03523,39.62078,Changamwe,2022.0,36.5,185.0,2820.0
+5423,Mainland Health Centre (Changamwe),Health Centre,Private Practice - Unspecified,Mombasa,Changamwe,Changamwe,Changamwe,Magongo,CHANGAMWE,Mombasa,-4.03523,39.62078,Changamwe,2021.0,34.9,175.0,2750.0
+5424,Mainland Health Centre (Magongo),Health Centre,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Mainland,CHANGAMWE,Mombasa,-4.02243,39.62032,Changamwe,2023.0,38.7,195.0,2890.0
+5424,Mainland Health Centre (Magongo),Health Centre,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Mainland,CHANGAMWE,Mombasa,-4.02243,39.62032,Changamwe,2022.0,36.5,185.0,2820.0
+5424,Mainland Health Centre (Magongo),Health Centre,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Mainland,CHANGAMWE,Mombasa,-4.02243,39.62032,Changamwe,2021.0,34.9,175.0,2750.0
+5425,Mainview Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Magongo,CHANGAMWE,Mombasa,-4.02258,39.62075,Changamwe,2023.0,38.7,195.0,2890.0
+5425,Mainview Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Magongo,CHANGAMWE,Mombasa,-4.02258,39.62075,Changamwe,2022.0,36.5,185.0,2820.0
+5425,Mainview Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Magongo,CHANGAMWE,Mombasa,-4.02258,39.62075,Changamwe,2021.0,34.9,175.0,2750.0
+5433,Majengo Dispensary (Mombasa),Dispensary,Local Authority,Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Mombasa,-4.04839,39.66051,,,,,
+5451,Makande Healthcare Services,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Mvita,Island,Tudor,Makande,MVITA,Gateway paradise hotel,-4.04075,39.65629,,,,,
+5486,Makupa Maternity & Nursing Home,Nursing Home,Private Enterprise (Institution),Mombasa,Changamwe,Island, , ,CHANGAMWE,Mombasa,-4.04518,39.66064,Changamwe,2023.0,38.7,195.0,2890.0
+5486,Makupa Maternity & Nursing Home,Nursing Home,Private Enterprise (Institution),Mombasa,Changamwe,Island, , ,CHANGAMWE,Mombasa,-4.04518,39.66064,Changamwe,2022.0,36.5,185.0,2820.0
+5486,Makupa Maternity & Nursing Home,Nursing Home,Private Enterprise (Institution),Mombasa,Changamwe,Island, , ,CHANGAMWE,Mombasa,-4.04518,39.66064,Changamwe,2021.0,34.9,175.0,2750.0
+5655,Marie Stopes Clinic (Kongowea),Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04624,39.6941,Kisauni,2023.0,41.5,210.0,3010.0
+5655,Marie Stopes Clinic (Kongowea),Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04624,39.6941,Kisauni,2022.0,39.8,200.0,2950.0
+5655,Marie Stopes Clinic (Kongowea),Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Kongowea,Kongowea,KISAUNI,Mombasa,-4.04624,39.6941,Kisauni,2021.0,37.2,190.0,2890.0
+5667,Marie Stopes Mombasa Nursing Home,Nursing Home,Private Practice - General Practitioner,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Mombasa,-4.06057,39.66324,,,,,
+5721,Mary Immaculate Cottage Hospital (Mombasa),Nursing Home,Other Faith Based,Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Mombasa,-4.0461,39.66333,,,,,
+5749,Mashauri Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.02254,39.68857,Kisauni,2023.0,41.5,210.0,3010.0
+5749,Mashauri Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.02254,39.68857,Kisauni,2022.0,39.8,200.0,2950.0
+5749,Mashauri Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.02254,39.68857,Kisauni,2021.0,37.2,190.0,2890.0
+5856,Maunguja Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Maunguja,KISAUNI,Maunguja Village,-3.97219,39.65101,Kisauni,2023.0,41.5,210.0,3010.0
+5856,Maunguja Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Maunguja,KISAUNI,Maunguja Village,-3.97219,39.65101,Kisauni,2022.0,39.8,200.0,2950.0
+5856,Maunguja Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Maunguja,KISAUNI,Maunguja Village,-3.97219,39.65101,Kisauni,2021.0,37.2,190.0,2890.0
+5868,Maweni CDF Dispensary (Kongowea),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Kongowea Maweni,-4.03833,39.69512,Kisauni,2023.0,41.5,210.0,3010.0
+5868,Maweni CDF Dispensary (Kongowea),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Kongowea Maweni,-4.03833,39.69512,Kisauni,2022.0,39.8,200.0,2950.0
+5868,Maweni CDF Dispensary (Kongowea),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Kongowea Maweni,-4.03833,39.69512,Kisauni,2021.0,37.2,190.0,2890.0
+5874,Maximillan Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.0993,39.64592,Likoni,2023.0,47.8,280.0,3680.0
+5874,Maximillan Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.0993,39.64592,Likoni,2022.0,45.9,270.0,3620.0
+5874,Maximillan Clinic,Medical Clinic,Private Practice - General Practitioner,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.0993,39.64592,Likoni,2021.0,43.6,260.0,3550.0
+5902,Mbaraki Police VCT,VCT Centre (Stand-Alone),Other Public Institution,Mombasa,Mvita,Island, , ,MVITA, ,-4.06852,39.66539,,,,,
+5944,Mbuta Model Health Centre,Dispensary,Ministry of Health,Mombasa,Likoni,Longo,Mtongwe,Mbuta,LIKONI,Mombasa,-4.05077,39.66123,Likoni,2023.0,47.8,280.0,3680.0
+5944,Mbuta Model Health Centre,Dispensary,Ministry of Health,Mombasa,Likoni,Longo,Mtongwe,Mbuta,LIKONI,Mombasa,-4.05077,39.66123,Likoni,2022.0,45.9,270.0,3620.0
+5944,Mbuta Model Health Centre,Dispensary,Ministry of Health,Mombasa,Likoni,Longo,Mtongwe,Mbuta,LIKONI,Mombasa,-4.05077,39.66123,Likoni,2021.0,43.6,260.0,3550.0
+5955,Mecca Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2023.0,38.7,195.0,2890.0
+5955,Mecca Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2022.0,36.5,185.0,2820.0
+5955,Mecca Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2021.0,34.9,175.0,2750.0
+5980,Medina Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2023.0,38.7,195.0,2890.0
+5980,Medina Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2022.0,36.5,185.0,2820.0
+5980,Medina Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2021.0,34.9,175.0,2750.0
+5983,Meditrust Health Care Services,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Bombolulu,-4.02278,39.705,Kisauni,2023.0,41.5,210.0,3010.0
+5983,Meditrust Health Care Services,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Bombolulu,-4.02278,39.705,Kisauni,2022.0,39.8,200.0,2950.0
+5983,Meditrust Health Care Services,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Bombolulu,-4.02278,39.705,Kisauni,2021.0,37.2,190.0,2890.0
+6000,Memon Medical Centre,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Tononoka,Kaloleni,MVITA,Mwenbe Tayari  Market,-4.05311,39.66839,,,,,
+6034,Meridian Medical Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Railway Station,-4.06083,39.6605,,,,,
+6092,Mewa Hospital,Other Hospital,Other Faith Based,Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Mombasa,-4.05305,39.66154,,,,,
+6134,Mikanjuni Family Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Jomvu,CHANGAMWE,Mombasa,-4.00448,39.59928,Changamwe,2023.0,38.7,195.0,2890.0
+6134,Mikanjuni Family Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Jomvu,CHANGAMWE,Mombasa,-4.00448,39.59928,Changamwe,2022.0,36.5,185.0,2820.0
+6134,Mikanjuni Family Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Jomvu,CHANGAMWE,Mombasa,-4.00448,39.59928,Changamwe,2021.0,34.9,175.0,2750.0
+6135,Mikanjuni Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Jomvu,CHANGAMWE,Mombasa,-3.99804,39.60097,Changamwe,2023.0,38.7,195.0,2890.0
+6135,Mikanjuni Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Jomvu,CHANGAMWE,Mombasa,-3.99804,39.60097,Changamwe,2022.0,36.5,185.0,2820.0
+6135,Mikanjuni Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Jomvu,CHANGAMWE,Mombasa,-3.99804,39.60097,Changamwe,2021.0,34.9,175.0,2750.0
+6138,Mikindani (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Jomvu,Mikindani,CHANGAMWE,Mombasa,-4.00509,39.62816,Changamwe,2023.0,38.7,195.0,2890.0
+6138,Mikindani (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Jomvu,Mikindani,CHANGAMWE,Mombasa,-4.00509,39.62816,Changamwe,2022.0,36.5,185.0,2820.0
+6138,Mikindani (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Jomvu,Mikindani,CHANGAMWE,Mombasa,-4.00509,39.62816,Changamwe,2021.0,34.9,175.0,2750.0
+6139,Mikindani Catholic Dispensary,Dispensary,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Jomvu,Mikindani,Kwa Shee,CHANGAMWE, ,-4.00193,39.62971,Changamwe,2023.0,38.7,195.0,2890.0
+6139,Mikindani Catholic Dispensary,Dispensary,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Jomvu,Mikindani,Kwa Shee,CHANGAMWE, ,-4.00193,39.62971,Changamwe,2022.0,36.5,185.0,2820.0
+6139,Mikindani Catholic Dispensary,Dispensary,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Jomvu,Mikindani,Kwa Shee,CHANGAMWE, ,-4.00193,39.62971,Changamwe,2021.0,34.9,175.0,2750.0
+6140,Mikindani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Kwa Shee,CHANGAMWE,Mombasa,-4.00356,39.62987,Changamwe,2023.0,38.7,195.0,2890.0
+6140,Mikindani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Kwa Shee,CHANGAMWE,Mombasa,-4.00356,39.62987,Changamwe,2022.0,36.5,185.0,2820.0
+6140,Mikindani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Mikindani,Kwa Shee,CHANGAMWE,Mombasa,-4.00356,39.62987,Changamwe,2021.0,34.9,175.0,2750.0
+6172,Miranga Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.01484,39.61755,Changamwe,2023.0,38.7,195.0,2890.0
+6172,Miranga Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.01484,39.61755,Changamwe,2022.0,36.5,185.0,2820.0
+6172,Miranga Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.01484,39.61755,Changamwe,2021.0,34.9,175.0,2750.0
+6181,Miritini (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.0111,39.63027,Changamwe,2023.0,38.7,195.0,2890.0
+6181,Miritini (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.0111,39.63027,Changamwe,2022.0,36.5,185.0,2820.0
+6181,Miritini (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.0111,39.63027,Changamwe,2021.0,34.9,175.0,2750.0
+6182,Miritini CDF Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.00184,39.58399,Changamwe,2023.0,38.7,195.0,2890.0
+6182,Miritini CDF Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.00184,39.58399,Changamwe,2022.0,36.5,185.0,2820.0
+6182,Miritini CDF Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.00184,39.58399,Changamwe,2021.0,34.9,175.0,2750.0
+6187,Mishoroni Dispensary,Dispensary,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01894,39.68344,Kisauni,2023.0,41.5,210.0,3010.0
+6187,Mishoroni Dispensary,Dispensary,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01894,39.68344,Kisauni,2022.0,39.8,200.0,2950.0
+6187,Mishoroni Dispensary,Dispensary,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01894,39.68344,Kisauni,2021.0,37.2,190.0,2890.0
+6223,Mjeni Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Near Precious Twins primary school - Mombasa,-4.0361,39.69119,Kisauni,2023.0,41.5,210.0,3010.0
+6223,Mjeni Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Near Precious Twins primary school - Mombasa,-4.0361,39.69119,Kisauni,2022.0,39.8,200.0,2950.0
+6223,Mjeni Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Near Precious Twins primary school - Mombasa,-4.0361,39.69119,Kisauni,2021.0,37.2,190.0,2890.0
+6233,Mlaleo Health Centre,Nursing Home,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Mombasa,-4.02771,39.68397,Kisauni,2023.0,41.5,210.0,3010.0
+6233,Mlaleo Health Centre,Nursing Home,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Mombasa,-4.02771,39.68397,Kisauni,2022.0,39.8,200.0,2950.0
+6233,Mlaleo Health Centre,Nursing Home,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Mombasa,-4.02771,39.68397,Kisauni,2021.0,37.2,190.0,2890.0
+6234,Mlaleo Health Centre (MOH),Health Centre,Ministry of Health,Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Kongowea market,-4.02796,39.68619,Kisauni,2023.0,41.5,210.0,3010.0
+6234,Mlaleo Health Centre (MOH),Health Centre,Ministry of Health,Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Kongowea market,-4.02796,39.68619,Kisauni,2022.0,39.8,200.0,2950.0
+6234,Mlaleo Health Centre (MOH),Health Centre,Ministry of Health,Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Kongowea market,-4.02796,39.68619,Kisauni,2021.0,37.2,190.0,2890.0
+6278,Moi Airport Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03177,39.60411,Changamwe,2023.0,38.7,195.0,2890.0
+6278,Moi Airport Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03177,39.60411,Changamwe,2022.0,36.5,185.0,2820.0
+6278,Moi Airport Dispensary,Dispensary,Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03177,39.60411,Changamwe,2021.0,34.9,175.0,2750.0
+6302,Mombasa Catholic Health Care Services,Health Programme,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Kipevu,Chaani,CHANGAMWE,Mombasa/ Chaani Market,-4.01092,39.37236,Changamwe,2023.0,38.7,195.0,2890.0
+6302,Mombasa Catholic Health Care Services,Health Programme,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Kipevu,Chaani,CHANGAMWE,Mombasa/ Chaani Market,-4.01092,39.37236,Changamwe,2022.0,36.5,185.0,2820.0
+6302,Mombasa Catholic Health Care Services,Health Programme,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Kipevu,Chaani,CHANGAMWE,Mombasa/ Chaani Market,-4.01092,39.37236,Changamwe,2021.0,34.9,175.0,2750.0
+6303,Mombasa County Beyond Zero Mobile Clinic,Medical Clinic,Ministry of Health,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Old Town,-4.04295,39.66795,,,,,
+6304,Mombasa Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.06495,39.68049,,,,,
+6305,Mombasa Medicare Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Mtopanag,-4.0314,39.68363,Kisauni,2023.0,41.5,210.0,3010.0
+6305,Mombasa Medicare Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Mtopanag,-4.0314,39.68363,Kisauni,2022.0,39.8,200.0,2950.0
+6305,Mombasa Medicare Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Mtopanga,KISAUNI,Mtopanag,-4.0314,39.68363,Kisauni,2021.0,37.2,190.0,2890.0
+6306,Mombasa Polytechnic Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island, , ,MVITA, ,-4.036,39.66864,,,,,
+6308,Mombasa Roadside Wellness Centre,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Kipevu,Kipevu,CHANGAMWE,Mombasa,-4.0401,39.6331,Changamwe,2023.0,38.7,195.0,2890.0
+6308,Mombasa Roadside Wellness Centre,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Kipevu,Kipevu,CHANGAMWE,Mombasa,-4.0401,39.6331,Changamwe,2022.0,36.5,185.0,2820.0
+6308,Mombasa Roadside Wellness Centre,Medical Clinic,Non-Governmental Organizations,Mombasa,Changamwe,Changamwe,Kipevu,Kipevu,CHANGAMWE,Mombasa,-4.0401,39.6331,Changamwe,2021.0,34.9,175.0,2750.0
+6316,Montana Hospital,Other Hospital,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kisauni,Magogoni,KISAUNI,Kongowea,-4.01619,39.68699,Kisauni,2023.0,41.5,210.0,3010.0
+6316,Montana Hospital,Other Hospital,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kisauni,Magogoni,KISAUNI,Kongowea,-4.01619,39.68699,Kisauni,2022.0,39.8,200.0,2950.0
+6316,Montana Hospital,Other Hospital,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kisauni,Magogoni,KISAUNI,Kongowea,-4.01619,39.68699,Kisauni,2021.0,37.2,190.0,2890.0
+6341,Mother Amadea Health Centre,Nursing Home,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Mikindani,Birikani,CHANGAMWE,Mombasa,-4.00434,39.62743,Changamwe,2023.0,38.7,195.0,2890.0
+6341,Mother Amadea Health Centre,Nursing Home,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Mikindani,Birikani,CHANGAMWE,Mombasa,-4.00434,39.62743,Changamwe,2022.0,36.5,185.0,2820.0
+6341,Mother Amadea Health Centre,Nursing Home,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Mikindani,Birikani,CHANGAMWE,Mombasa,-4.00434,39.62743,Changamwe,2021.0,34.9,175.0,2750.0
+6348,Mother Teresa Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01392,39.6208,Changamwe,2023.0,38.7,195.0,2890.0
+6348,Mother Teresa Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01392,39.6208,Changamwe,2022.0,36.5,185.0,2820.0
+6348,Mother Teresa Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01392,39.6208,Changamwe,2021.0,34.9,175.0,2750.0
+6376,Mrima CDF Health Cenre,Health Centre,Ministry of Health,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09835,39.65146,Likoni,2023.0,47.8,280.0,3680.0
+6376,Mrima CDF Health Cenre,Health Centre,Ministry of Health,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09835,39.65146,Likoni,2022.0,45.9,270.0,3620.0
+6376,Mrima CDF Health Cenre,Health Centre,Ministry of Health,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09835,39.65146,Likoni,2021.0,43.6,260.0,3550.0
+6387,Msikiti Noor Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.02597,39.62859,Changamwe,2023.0,38.7,195.0,2890.0
+6387,Msikiti Noor Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.02597,39.62859,Changamwe,2022.0,36.5,185.0,2820.0
+6387,Msikiti Noor Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.02597,39.62859,Changamwe,2021.0,34.9,175.0,2750.0
+6418,MTC Mombasa,Dispensary,Other Public Institution,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Mombasa,-4.04562,39.6684,,,,,
+6423,Mtongwe (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Likoni,Longo,Mtongwe,Mtongwe,LIKONI,Mombasa,-4.08108,39.60914,Likoni,2023.0,47.8,280.0,3680.0
+6423,Mtongwe (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Likoni,Longo,Mtongwe,Mtongwe,LIKONI,Mombasa,-4.08108,39.60914,Likoni,2022.0,45.9,270.0,3620.0
+6423,Mtongwe (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Likoni,Longo,Mtongwe,Mtongwe,LIKONI,Mombasa,-4.08108,39.60914,Likoni,2021.0,43.6,260.0,3550.0
+6425,Mtopanga Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00609,39.69667,Kisauni,2023.0,41.5,210.0,3010.0
+6425,Mtopanga Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00609,39.69667,Kisauni,2022.0,39.8,200.0,2950.0
+6425,Mtopanga Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.00609,39.69667,Kisauni,2021.0,37.2,190.0,2890.0
+6743,Mvita Dispensary,Dispensary,Local Authority,Mombasa,Mvita,Island,Majengo,Majengo,MVITA,Near DO's office Mvita,-4.05132,39.65843,,,,,
+6751,Mwakirunge Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Mwakirunge,KISAUNI,Mwakirunge Dumping Site,-4.03355,39.66053,Kisauni,2023.0,41.5,210.0,3010.0
+6751,Mwakirunge Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Mwakirunge,KISAUNI,Mwakirunge Dumping Site,-4.03355,39.66053,Kisauni,2022.0,39.8,200.0,2950.0
+6751,Mwakirunge Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Mwakirunge,KISAUNI,Mwakirunge Dumping Site,-4.03355,39.66053,Kisauni,2021.0,37.2,190.0,2890.0
+6766,Mwangaza Medical Clinic (Bakarani),Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Bakarani,KISAUNI,Bakarani,-4.0149,39.69644,Kisauni,2023.0,41.5,210.0,3010.0
+6766,Mwangaza Medical Clinic (Bakarani),Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Bakarani,KISAUNI,Bakarani,-4.0149,39.69644,Kisauni,2022.0,39.8,200.0,2950.0
+6766,Mwangaza Medical Clinic (Bakarani),Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Bakarani,KISAUNI,Bakarani,-4.0149,39.69644,Kisauni,2021.0,37.2,190.0,2890.0
+6803,Mwembe Tayari Staff Clinic,Dispensary,Local Authority,Mombasa,Mvita,Island,Mwembe Tayari,Mwembe Tayari,MVITA,Mombasa,-4.05668,39.66981,,,,,
+6869,Nairobi Homes Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Mtamboni,-4.00233,39.7013,Kisauni,2023.0,41.5,210.0,3010.0
+6869,Nairobi Homes Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Mtamboni,-4.00233,39.7013,Kisauni,2022.0,39.8,200.0,2950.0
+6869,Nairobi Homes Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Mtamboni,-4.00233,39.7013,Kisauni,2021.0,37.2,190.0,2890.0
+7130,New Age VCT,VCT Centre (Stand-Alone),Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Timbwani,LIKONI,Mombasa,-4.09002,39.67122,Likoni,2023.0,47.8,280.0,3680.0
+7130,New Age VCT,VCT Centre (Stand-Alone),Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Timbwani,LIKONI,Mombasa,-4.09002,39.67122,Likoni,2022.0,45.9,270.0,3620.0
+7130,New Age VCT,VCT Centre (Stand-Alone),Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Timbwani,LIKONI,Mombasa,-4.09002,39.67122,Likoni,2021.0,43.6,260.0,3550.0
+7134,New Chaani Healthcare Clinic & Laboratory,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03151,39.62695,Changamwe,2023.0,38.7,195.0,2890.0
+7134,New Chaani Healthcare Clinic & Laboratory,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03151,39.62695,Changamwe,2022.0,36.5,185.0,2820.0
+7134,New Chaani Healthcare Clinic & Laboratory,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03151,39.62695,Changamwe,2021.0,34.9,175.0,2750.0
+7140,New Jamin Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.0037,39.58025,Changamwe,2023.0,38.7,195.0,2890.0
+7140,New Jamin Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.0037,39.58025,Changamwe,2022.0,36.5,185.0,2820.0
+7140,New Jamin Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Jomvu,Miritini,Miritini,CHANGAMWE,Mombasa,-4.0037,39.58025,Changamwe,2021.0,34.9,175.0,2750.0
+7149,New Mtongwe Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Longo,Longo,LIKONI,Mombasa,-4.07537,39.64023,Likoni,2023.0,47.8,280.0,3680.0
+7149,New Mtongwe Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Longo,Longo,LIKONI,Mombasa,-4.07537,39.64023,Likoni,2022.0,45.9,270.0,3620.0
+7149,New Mtongwe Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Longo,Longo,LIKONI,Mombasa,-4.07537,39.64023,Likoni,2021.0,43.6,260.0,3550.0
+7152,New Nyali Paeds Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02564,39.7103,Kisauni,2023.0,41.5,210.0,3010.0
+7152,New Nyali Paeds Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02564,39.7103,Kisauni,2022.0,39.8,200.0,2950.0
+7152,New Nyali Paeds Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02564,39.7103,Kisauni,2021.0,37.2,190.0,2890.0
+7156,New Road Medical Care,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03578,39.61982,Changamwe,2023.0,38.7,195.0,2890.0
+7156,New Road Medical Care,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03578,39.61982,Changamwe,2022.0,36.5,185.0,2820.0
+7156,New Road Medical Care,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03578,39.61982,Changamwe,2021.0,34.9,175.0,2750.0
+7287,Nguuni Health Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-3.99343,39.69584,Kisauni,2023.0,41.5,210.0,3010.0
+7287,Nguuni Health Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-3.99343,39.69584,Kisauni,2022.0,39.8,200.0,2950.0
+7287,Nguuni Health Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-3.99343,39.69584,Kisauni,2021.0,37.2,190.0,2890.0
+7453,Nyali Children Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Nyali,KISAUNI,Mombasa,-4.02978,39.71511,Kisauni,2023.0,41.5,210.0,3010.0
+7453,Nyali Children Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Nyali,KISAUNI,Mombasa,-4.02978,39.71511,Kisauni,2022.0,39.8,200.0,2950.0
+7453,Nyali Children Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Nyali,KISAUNI,Mombasa,-4.02978,39.71511,Kisauni,2021.0,37.2,190.0,2890.0
+7454,Nyali Childrens Hospital,Health Centre,Private Practice - General Practitioner,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.0851,39.66229,Likoni,2023.0,47.8,280.0,3680.0
+7454,Nyali Childrens Hospital,Health Centre,Private Practice - General Practitioner,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.0851,39.66229,Likoni,2022.0,45.9,270.0,3620.0
+7454,Nyali Childrens Hospital,Health Centre,Private Practice - General Practitioner,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.0851,39.66229,Likoni,2021.0,43.6,260.0,3550.0
+7455,Nyali Health Care Limited,Dispensary,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Nakumatt Nyali,-4.02797,39.71669,Kisauni,2023.0,41.5,210.0,3010.0
+7455,Nyali Health Care Limited,Dispensary,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Nakumatt Nyali,-4.02797,39.71669,Kisauni,2022.0,39.8,200.0,2950.0
+7455,Nyali Health Care Limited,Dispensary,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Nakumatt Nyali,-4.02797,39.71669,Kisauni,2021.0,37.2,190.0,2890.0
+7586,Nys Dispensary (Kilindini),Dispensary,Ministry of Health,Mombasa,Likoni,Longo,Mtongwe,Mtongwe,LIKONI,Mombasa,-4.03872,39.60323,Likoni,2023.0,47.8,280.0,3680.0
+7586,Nys Dispensary (Kilindini),Dispensary,Ministry of Health,Mombasa,Likoni,Longo,Mtongwe,Mtongwe,LIKONI,Mombasa,-4.03872,39.60323,Likoni,2022.0,45.9,270.0,3620.0
+7586,Nys Dispensary (Kilindini),Dispensary,Ministry of Health,Mombasa,Likoni,Longo,Mtongwe,Mtongwe,LIKONI,Mombasa,-4.03872,39.60323,Likoni,2021.0,43.6,260.0,3550.0
+7642,Ocean Breeze Medical Facilty,Nursing Home,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi,-4.00366,39.70989,Kisauni,2023.0,41.5,210.0,3010.0
+7642,Ocean Breeze Medical Facilty,Nursing Home,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi,-4.00366,39.70989,Kisauni,2022.0,39.8,200.0,2950.0
+7642,Ocean Breeze Medical Facilty,Nursing Home,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi,-4.00366,39.70989,Kisauni,2021.0,37.2,190.0,2890.0
+7777,Om Dental Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Mombasa,-4.04562,39.6684,,,,,
+7814,Optimum Care Medical,Medical Clinic,Private Practice - General Practitioner,Mombasa,Mvita,Island,Kizingo,Kizingo,MVITA,Mwembr Tayari,-4.06535,39.67165,,,,,
+7892,Palani Health Care Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03219,39.68243,Kisauni,2023.0,41.5,210.0,3010.0
+7892,Palani Health Care Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03219,39.68243,Kisauni,2022.0,39.8,200.0,2950.0
+7892,Palani Health Care Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.03219,39.68243,Kisauni,2021.0,37.2,190.0,2890.0
+7902,Pandya Memorial Hospital,Other Hospital,Private Enterprise (Institution),Mombasa,Mvita,Island,Ganjoni,Kizingo,KISAUNI,Mombasa,-4.06744,39.67127,,,,,
+7941,PCEA Makupa Medical Clinic,Medical Clinic,Christian Health Association of Kenya,Mombasa,Mvita,Island,Tudor,Tudor 4,MVITA,Makupa,-4.03971,39.65826,,,,,
+7960,Pendo Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02771,39.61241,Changamwe,2023.0,38.7,195.0,2890.0
+7960,Pendo Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02771,39.61241,Changamwe,2022.0,36.5,185.0,2820.0
+7960,Pendo Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02771,39.61241,Changamwe,2021.0,34.9,175.0,2750.0
+8037,Port Reitz District Hospital,District Hospital,Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03883,39.60313,Changamwe,2023.0,38.7,195.0,2890.0
+8037,Port Reitz District Hospital,District Hospital,Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03883,39.60313,Changamwe,2022.0,36.5,185.0,2820.0
+8037,Port Reitz District Hospital,District Hospital,Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03883,39.60313,Changamwe,2021.0,34.9,175.0,2750.0
+8038,Port Reitz MTC Dispensary,Medical Clinic,Academic (if registered),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2023.0,38.7,195.0,2890.0
+8038,Port Reitz MTC Dispensary,Medical Clinic,Academic (if registered),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2022.0,36.5,185.0,2820.0
+8038,Port Reitz MTC Dispensary,Medical Clinic,Academic (if registered),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2021.0,34.9,175.0,2750.0
+8041,Portreitz Youth Friendly Centre,VCT Centre (Stand-Alone),Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03874,39.60344,Changamwe,2023.0,38.7,195.0,2890.0
+8041,Portreitz Youth Friendly Centre,VCT Centre (Stand-Alone),Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03874,39.60344,Changamwe,2022.0,36.5,185.0,2820.0
+8041,Portreitz Youth Friendly Centre,VCT Centre (Stand-Alone),Ministry of Health,Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03874,39.60344,Changamwe,2021.0,34.9,175.0,2750.0
+8061,Prima Medical Centre,Medical Clinic,Private Practice - Medical Specialist,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Vescon 1,-4.00229,39.70663,Kisauni,2023.0,41.5,210.0,3010.0
+8061,Prima Medical Centre,Medical Clinic,Private Practice - Medical Specialist,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Vescon 1,-4.00229,39.70663,Kisauni,2022.0,39.8,200.0,2950.0
+8061,Prima Medical Centre,Medical Clinic,Private Practice - Medical Specialist,Mombasa,Kisauni,Kisauni,Bamburi,Mwembelegeza,KISAUNI,Bamburi Vescon 1,-4.00229,39.70663,Kisauni,2021.0,37.2,190.0,2890.0
+8113,Queen Kadede Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.01207,39.67991,Kisauni,2023.0,41.5,210.0,3010.0
+8113,Queen Kadede Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.01207,39.67991,Kisauni,2022.0,39.8,200.0,2950.0
+8113,Queen Kadede Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kisauni,KISAUNI,Mombasa,-4.01207,39.67991,Kisauni,2021.0,37.2,190.0,2890.0
+8144,Railway Dispensary,Dispensary,Ministry of Health,Mombasa,Mvita,Mvita,Shimanzi,Shimanzi,MVITA,Majengo Market,-4.04902,39.65064,,,,,
+8210,Regional Blood Transfusion Center (Coast),Regional Blood Transfusion Centre,Ministry of Health,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Bondeni-Marikiti,-4.02796,39.68619,,,,,
+8262,Riflot Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00619,39.62843,Changamwe,2023.0,38.7,195.0,2890.0
+8262,Riflot Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00619,39.62843,Changamwe,2022.0,36.5,185.0,2820.0
+8262,Riflot Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00619,39.62843,Changamwe,2021.0,34.9,175.0,2750.0
+8440,Sahla Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Majengo Market,-4.05591,39.66593,,,,,
+8441,Saifee Foundation Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Bondeni,Kikoani,MVITA,Bondeni,-4.05338,39.67176,,,,,
+8450,Salaam Hospital,Nursing Home,Private Practice - General Practitioner,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Majengo,-4.0447,39.66391,,,,,
+8476,Samba Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Barisheba,KISAUNI,Barisheba - Mombasa,-4.02442,39.68785,Kisauni,2023.0,41.5,210.0,3010.0
+8476,Samba Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Barisheba,KISAUNI,Barisheba - Mombasa,-4.02442,39.68785,Kisauni,2022.0,39.8,200.0,2950.0
+8476,Samba Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Barisheba,KISAUNI,Barisheba - Mombasa,-4.02442,39.68785,Kisauni,2021.0,37.2,190.0,2890.0
+8508,Santa Maria Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09207,39.65824,Likoni,2023.0,47.8,280.0,3680.0
+8508,Santa Maria Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09207,39.65824,Likoni,2022.0,45.9,270.0,3620.0
+8508,Santa Maria Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09207,39.65824,Likoni,2021.0,43.6,260.0,3550.0
+8531,Sau Health Services,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09794,39.64541,Likoni,2023.0,47.8,280.0,3680.0
+8531,Sau Health Services,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09794,39.64541,Likoni,2022.0,45.9,270.0,3620.0
+8531,Sau Health Services,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.09794,39.64541,Likoni,2021.0,43.6,260.0,3550.0
+8532,Savana Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.02331,39.68086,Kisauni,2023.0,41.5,210.0,3010.0
+8532,Savana Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.02331,39.68086,Kisauni,2022.0,39.8,200.0,2950.0
+8532,Savana Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.02331,39.68086,Kisauni,2021.0,37.2,190.0,2890.0
+8534,Savani Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.10297,39.64272,Likoni,2023.0,47.8,280.0,3680.0
+8534,Savani Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.10297,39.64272,Likoni,2022.0,45.9,270.0,3620.0
+8534,Savani Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.10297,39.64272,Likoni,2021.0,43.6,260.0,3550.0
+8536,Savannah Likoni Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Likoni, ,LIKONI,Mombasa,-4.08483,39.65374,Likoni,2023.0,47.8,280.0,3680.0
+8536,Savannah Likoni Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Likoni, ,LIKONI,Mombasa,-4.08483,39.65374,Likoni,2022.0,45.9,270.0,3620.0
+8536,Savannah Likoni Medical Centre,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Likoni,Likoni,Likoni, ,LIKONI,Mombasa,-4.08483,39.65374,Likoni,2021.0,43.6,260.0,3550.0
+8543,Sayyida Fatimah Hospital,Other Hospital,Other Faith Based,Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Mombasa,-4.02832,39.68701,Kisauni,2023.0,41.5,210.0,3010.0
+8543,Sayyida Fatimah Hospital,Other Hospital,Other Faith Based,Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Mombasa,-4.02832,39.68701,Kisauni,2022.0,39.8,200.0,2950.0
+8543,Sayyida Fatimah Hospital,Other Hospital,Other Faith Based,Mombasa,Kisauni,Kisauni,Kisauni,Mlaleo,KISAUNI,Mombasa,-4.02832,39.68701,Kisauni,2021.0,37.2,190.0,2890.0
+8549,Seaside Nursing Home,Nursing Home,Private Practice - Unspecified,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,"Ganjoni Primary School, Mansoni Hotel",-4.06465,39.66483,,,,,
+8572,Senior Staff Medical Clinic (MCM),Dispensary,Local Authority,Mombasa,Mvita,Island,Old Town,Makadara,MVITA,Mombasa,-4.06217,39.67344,,,,,
+8582,Serena Beach Hotel & Spa Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.97185,39.7502,Kisauni,2023.0,41.5,210.0,3010.0
+8582,Serena Beach Hotel & Spa Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.97185,39.7502,Kisauni,2022.0,39.8,200.0,2950.0
+8582,Serena Beach Hotel & Spa Staff Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.97185,39.7502,Kisauni,2021.0,37.2,190.0,2890.0
+8599,Sevani Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.10297,39.64271,Likoni,2023.0,47.8,280.0,3680.0
+8599,Sevani Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.10297,39.64271,Likoni,2022.0,45.9,270.0,3620.0
+8599,Sevani Medical Centre,Medical Clinic,Private Enterprise (Institution),Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.10297,39.64271,Likoni,2021.0,43.6,260.0,3550.0
+8613,Shalom Health Services,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02564,39.7103,Kisauni,2023.0,41.5,210.0,3010.0
+8613,Shalom Health Services,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02564,39.7103,Kisauni,2022.0,39.8,200.0,2950.0
+8613,Shalom Health Services,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.02564,39.7103,Kisauni,2021.0,37.2,190.0,2890.0
+8632,Shanzu Teachers College Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.9682,39.74233,Kisauni,2023.0,41.5,210.0,3010.0
+8632,Shanzu Teachers College Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.9682,39.74233,Kisauni,2022.0,39.8,200.0,2950.0
+8632,Shanzu Teachers College Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.9682,39.74233,Kisauni,2021.0,37.2,190.0,2890.0
+8640,Sheikh Nurein Medical Centre,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,MwembeTayari, ,MVITA,Mwembe Tayari,-4.05998,39.6656,,,,,
+8655,Shika Adabu (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.11271,39.63764,Likoni,2023.0,47.8,280.0,3680.0
+8655,Shika Adabu (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.11271,39.63764,Likoni,2022.0,45.9,270.0,3620.0
+8655,Shika Adabu (MCM) Dispensary,Dispensary,Local Authority,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.11271,39.63764,Likoni,2021.0,43.6,260.0,3550.0
+8662,Shiloh Nursing Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Mlaleo,KISAUNI,V.O.K Stage,-4.02824,39.6885,Kisauni,2023.0,41.5,210.0,3010.0
+8662,Shiloh Nursing Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Mlaleo,KISAUNI,V.O.K Stage,-4.02824,39.6885,Kisauni,2022.0,39.8,200.0,2950.0
+8662,Shiloh Nursing Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Mlaleo,KISAUNI,V.O.K Stage,-4.02824,39.6885,Kisauni,2021.0,37.2,190.0,2890.0
+8666,Shimo Borstal Dispensary (GK Prison),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.96818,39.73365,Kisauni,2023.0,41.5,210.0,3010.0
+8666,Shimo Borstal Dispensary (GK Prison),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.96818,39.73365,Kisauni,2022.0,39.8,200.0,2950.0
+8666,Shimo Borstal Dispensary (GK Prison),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.96818,39.73365,Kisauni,2021.0,37.2,190.0,2890.0
+8667,Shimo La Tewa Annex Dispensary (GK Prison),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Utange,KISAUNI,Shanzu - Mombasa,-3.96256,39.72619,Kisauni,2023.0,41.5,210.0,3010.0
+8667,Shimo La Tewa Annex Dispensary (GK Prison),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Utange,KISAUNI,Shanzu - Mombasa,-3.96256,39.72619,Kisauni,2022.0,39.8,200.0,2950.0
+8667,Shimo La Tewa Annex Dispensary (GK Prison),Dispensary,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Utange,KISAUNI,Shanzu - Mombasa,-3.96256,39.72619,Kisauni,2021.0,37.2,190.0,2890.0
+8668,Shimo La Tewa High School Dispensary,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.96036,39.74356,Kisauni,2023.0,41.5,210.0,3010.0
+8668,Shimo La Tewa High School Dispensary,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.96036,39.74356,Kisauni,2022.0,39.8,200.0,2950.0
+8668,Shimo La Tewa High School Dispensary,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Mombasa,-3.96036,39.74356,Kisauni,2021.0,37.2,190.0,2890.0
+8669,Shimo-La Tewa Health Centre (GK Prison),Health Centre,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.9562,39.73845,Kisauni,2023.0,41.5,210.0,3010.0
+8669,Shimo-La Tewa Health Centre (GK Prison),Health Centre,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.9562,39.73845,Kisauni,2022.0,39.8,200.0,2950.0
+8669,Shimo-La Tewa Health Centre (GK Prison),Health Centre,Ministry of Health,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.9562,39.73845,Kisauni,2021.0,37.2,190.0,2890.0
+8688,Shree Cuteh Sat Sanf Swaminara,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Mwembe Tayari,Mwembe Tayari,MVITA,Mombasa,-4.0566,39.6651,,,,,
+8691,Shukrani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kongowea,KISAUNI,Mombasa,-4.04336,39.68613,Kisauni,2023.0,41.5,210.0,3010.0
+8691,Shukrani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kongowea,KISAUNI,Mombasa,-4.04336,39.68613,Kisauni,2022.0,39.8,200.0,2950.0
+8691,Shukrani Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kisauni,Kongowea,KISAUNI,Mombasa,-4.04336,39.68613,Kisauni,2021.0,37.2,190.0,2890.0
+8762,Singawa Medical Centre,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.0835,39.6546,Likoni,2023.0,47.8,280.0,3680.0
+8762,Singawa Medical Centre,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.0835,39.6546,Likoni,2022.0,45.9,270.0,3620.0
+8762,Singawa Medical Centre,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Likoni,Likoni,LIKONI,Mombasa,-4.0835,39.6546,Likoni,2021.0,43.6,260.0,3550.0
+8810,Skans Health Care Centre,Nursing Home,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01782,39.68419,Kisauni,2023.0,41.5,210.0,3010.0
+8810,Skans Health Care Centre,Nursing Home,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01782,39.68419,Kisauni,2022.0,39.8,200.0,2950.0
+8810,Skans Health Care Centre,Nursing Home,Private Practice - Unspecified,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.01782,39.68419,Kisauni,2021.0,37.2,190.0,2890.0
+8889,Soweto Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Portreiz,Magongo,CHANGAMWE,Mombasa,-4.02856,39.61546,Changamwe,2023.0,38.7,195.0,2890.0
+8889,Soweto Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Portreiz,Magongo,CHANGAMWE,Mombasa,-4.02856,39.61546,Changamwe,2022.0,36.5,185.0,2820.0
+8889,Soweto Medical Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Portreiz,Magongo,CHANGAMWE,Mombasa,-4.02856,39.61546,Changamwe,2021.0,34.9,175.0,2750.0
+8897,Sparki Health Services,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Tudor 4,Sparki,MVITA,Mombasa,-4.04195,39.66153,,,,,
+8927,St Anne Medical Centre (Mombasa),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.03561,39.69071,Kisauni,2023.0,41.5,210.0,3010.0
+8927,St Anne Medical Centre (Mombasa),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.03561,39.69071,Kisauni,2022.0,39.8,200.0,2950.0
+8927,St Anne Medical Centre (Mombasa),Medical Clinic,Private Enterprise (Institution),Mombasa,Kisauni,Kisauni,Kongowea,Maweni,KISAUNI,Mombasa,-4.03561,39.69071,Kisauni,2021.0,37.2,190.0,2890.0
+8937,St Ann's Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2023.0,38.7,195.0,2890.0
+8937,St Ann's Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2022.0,36.5,185.0,2820.0
+8937,St Ann's Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Portreitz,Portreitz,CHANGAMWE,Mombasa,-4.03515,39.6011,Changamwe,2021.0,34.9,175.0,2750.0
+8981,St Elizabeth Medical Clinic Bakarani,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01516,39.69247,Kisauni,2023.0,41.5,210.0,3010.0
+8981,St Elizabeth Medical Clinic Bakarani,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01516,39.69247,Kisauni,2022.0,39.8,200.0,2950.0
+8981,St Elizabeth Medical Clinic Bakarani,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Mombasa,-4.01516,39.69247,Kisauni,2021.0,37.2,190.0,2890.0
+9000,St Grace Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03027,39.62555,Changamwe,2023.0,38.7,195.0,2890.0
+9000,St Grace Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03027,39.62555,Changamwe,2022.0,36.5,185.0,2820.0
+9000,St Grace Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03027,39.62555,Changamwe,2021.0,34.9,175.0,2750.0
+9002,St Hillarias Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03523,39.62078,Changamwe,2023.0,38.7,195.0,2890.0
+9002,St Hillarias Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03523,39.62078,Changamwe,2022.0,36.5,185.0,2820.0
+9002,St Hillarias Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Chaani,CHANGAMWE,Mombasa,-4.03523,39.62078,Changamwe,2021.0,34.9,175.0,2750.0
+9179,St Patricks Dispensary,Dispensary,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01189,39.63454,Changamwe,2023.0,38.7,195.0,2890.0
+9179,St Patricks Dispensary,Dispensary,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01189,39.63454,Changamwe,2022.0,36.5,185.0,2820.0
+9179,St Patricks Dispensary,Dispensary,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.01189,39.63454,Changamwe,2021.0,34.9,175.0,2750.0
+9211,St Richard Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.9698,39.73121,Kisauni,2023.0,41.5,210.0,3010.0
+9211,St Richard Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.9698,39.73121,Kisauni,2022.0,39.8,200.0,2950.0
+9211,St Richard Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Bamburi,Shanzu,KISAUNI,Shanzu,-3.9698,39.73121,Kisauni,2021.0,37.2,190.0,2890.0
+9232,St Thomas Maternity,Maternity Home,Private Practice - General Practitioner,Mombasa,Likoni,Likoni, , ,LIKONI,Mombasa,-4.09916,39.64498,Likoni,2023.0,47.8,280.0,3680.0
+9232,St Thomas Maternity,Maternity Home,Private Practice - General Practitioner,Mombasa,Likoni,Likoni, , ,LIKONI,Mombasa,-4.09916,39.64498,Likoni,2022.0,45.9,270.0,3620.0
+9232,St Thomas Maternity,Maternity Home,Private Practice - General Practitioner,Mombasa,Likoni,Likoni, , ,LIKONI,Mombasa,-4.09916,39.64498,Likoni,2021.0,43.6,260.0,3550.0
+9238,St Valeria Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.0219,39.62451,Changamwe,2023.0,38.7,195.0,2890.0
+9238,St Valeria Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.0219,39.62451,Changamwe,2022.0,36.5,185.0,2820.0
+9238,St Valeria Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.0219,39.62451,Changamwe,2021.0,34.9,175.0,2750.0
+9267,Stage View Medical Clinic - Likoni,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Longo,Bofu, ,LIKONI,Mombasa,-4.09782,39.63923,Likoni,2023.0,47.8,280.0,3680.0
+9267,Stage View Medical Clinic - Likoni,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Longo,Bofu, ,LIKONI,Mombasa,-4.09782,39.63923,Likoni,2022.0,45.9,270.0,3620.0
+9267,Stage View Medical Clinic - Likoni,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Longo,Bofu, ,LIKONI,Mombasa,-4.09782,39.63923,Likoni,2021.0,43.6,260.0,3550.0
+9281,State House Dispensary (Mombasa),Dispensary,Ministry of Health,Mombasa,Mvita,Island,Ganjoni,Kizingo,MVITA,Mombasa,-4.07196,39.66755,,,,,
+9285,Station Side Makupa Clinic,Medical Clinic,Private Practice - Unspecified,Mombasa,Mvita,Island,Makupa,Makupa,MVITA,Majengo Market,-4.04104,39.65734,,,,,
+9286,Stella Maris Medical Clinic,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.02951,39.62411,Likoni,2023.0,47.8,280.0,3680.0
+9286,Stella Maris Medical Clinic,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.02951,39.62411,Likoni,2022.0,45.9,270.0,3620.0
+9286,Stella Maris Medical Clinic,Medical Clinic,Kenya Episcopal Conference-Catholic Secretariat,Mombasa,Likoni,Likoni,Likoni,Bofu,LIKONI,Mombasa,-4.02951,39.62411,Likoni,2021.0,43.6,260.0,3550.0
+9451,Tayabi Medical and Dental Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Mkomani,KISAUNI,Kongowea market,-4.04317,39.68512,Kisauni,2023.0,41.5,210.0,3010.0
+9451,Tayabi Medical and Dental Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Mkomani,KISAUNI,Kongowea market,-4.04317,39.68512,Kisauni,2022.0,39.8,200.0,2950.0
+9451,Tayabi Medical and Dental Centre,Medical Clinic,Private Practice - General Practitioner,Mombasa,Kisauni,Kisauni,Kongowea,Mkomani,KISAUNI,Kongowea market,-4.04317,39.68512,Kisauni,2021.0,37.2,190.0,2890.0
+9519,The Nyali Childrens Hospital (Mikindani),Other Hospital,Private Practice - Medical Specialist,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00551,39.62928,Changamwe,2023.0,38.7,195.0,2890.0
+9519,The Nyali Childrens Hospital (Mikindani),Other Hospital,Private Practice - Medical Specialist,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00551,39.62928,Changamwe,2022.0,36.5,185.0,2820.0
+9519,The Nyali Childrens Hospital (Mikindani),Other Hospital,Private Practice - Medical Specialist,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00551,39.62928,Changamwe,2021.0,34.9,175.0,2750.0
+9553,Thureya Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2023.0,38.7,195.0,2890.0
+9553,Thureya Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2022.0,36.5,185.0,2820.0
+9553,Thureya Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Miritini,Kwa Jomvu,CHANGAMWE,Mombasa,-3.98311,39.5958,Changamwe,2021.0,34.9,175.0,2750.0
+9579,Timbwani Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Ujamaa,Ujamaa,LIKONI,Mombasa,-4.10284,39.64261,Likoni,2023.0,47.8,280.0,3680.0
+9579,Timbwani Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Ujamaa,Ujamaa,LIKONI,Mombasa,-4.10284,39.64261,Likoni,2022.0,45.9,270.0,3620.0
+9579,Timbwani Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Likoni,Likoni,Ujamaa,Ujamaa,LIKONI,Mombasa,-4.10284,39.64261,Likoni,2021.0,43.6,260.0,3550.0
+9607,Tom Mboyaschool Cp Clinic,Medical Clinic,Local Authority,Mombasa,Mvita,Island,Tononoka,Tononoka,MVITA,Buxton,-4.04688,39.66942,,,,,
+9613,Tononoka Administration Police Dispensary & VCT,Dispensary,Other Public Institution,Mombasa,Mvita,Island,Tononoka,Mzizima,MVITA,Mombasa,-4.0475,39.66935,,,,,
+9617,Top Hill Medical Centre,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mshomoroni,-4.01607,39.68426,Kisauni,2023.0,41.5,210.0,3010.0
+9617,Top Hill Medical Centre,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mshomoroni,-4.01607,39.68426,Kisauni,2022.0,39.8,200.0,2950.0
+9617,Top Hill Medical Centre,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mshomoroni,-4.01607,39.68426,Kisauni,2021.0,37.2,190.0,2890.0
+9643,Travellers Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02893,39.63023,Changamwe,2023.0,38.7,195.0,2890.0
+9643,Travellers Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02893,39.63023,Changamwe,2022.0,36.5,185.0,2820.0
+9643,Travellers Medical Clinic,Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02893,39.63023,Changamwe,2021.0,34.9,175.0,2750.0
+9648,Trinity Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Migadini,CHANGAMWE,Mombasa,-4.03998,39.62257,Changamwe,2023.0,38.7,195.0,2890.0
+9648,Trinity Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Migadini,CHANGAMWE,Mombasa,-4.03998,39.62257,Changamwe,2022.0,36.5,185.0,2820.0
+9648,Trinity Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Chaani,Migadini,CHANGAMWE,Mombasa,-4.03998,39.62257,Changamwe,2021.0,34.9,175.0,2750.0
+9659,Tudor District Hospital (Mombasa),Health Centre,Ministry of Health,Mombasa,Mvita,Island,Tudor,Tudor Estate,MVITA,Mombasa,-4.03993,39.664,,,,,
+9660,Tudor Health Care,Medical Clinic,Private Enterprise (Institution),Mombasa,Mvita,Island,Tudor,Tudor Estate,MVITA,Mombasa,-4.03712,39.66124,,,,,
+9661,Tudor Healthcare Services (Mikindani),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00333,39.62938,Changamwe,2023.0,38.7,195.0,2890.0
+9661,Tudor Healthcare Services (Mikindani),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00333,39.62938,Changamwe,2022.0,36.5,185.0,2820.0
+9661,Tudor Healthcare Services (Mikindani),Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Changamwe,Jomvu,Jomvu,CHANGAMWE,Mombasa,-4.00333,39.62938,Changamwe,2021.0,34.9,175.0,2750.0
+9662,Tudor Nursing Home,Nursing Home,Private Practice - Unspecified,Mombasa,Mvita,Island,Tudor,Tudor IV,MVITA,Tudor Market,-4.03369,39.66188,,,,,
+9682,Tumaini Childrens Home Out Patient Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi Stage,-4.00205,39.70069,Kisauni,2023.0,41.5,210.0,3010.0
+9682,Tumaini Childrens Home Out Patient Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi Stage,-4.00205,39.70069,Kisauni,2022.0,39.8,200.0,2950.0
+9682,Tumaini Childrens Home Out Patient Clinic,Medical Clinic,Non-Governmental Organizations,Mombasa,Kisauni,Kisauni,Bamburi,Bamburi,KISAUNI,Bamburi Stage,-4.00205,39.70069,Kisauni,2021.0,37.2,190.0,2890.0
+9703,Tumaini Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02552,39.61199,Changamwe,2023.0,38.7,195.0,2890.0
+9703,Tumaini Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02552,39.61199,Changamwe,2022.0,36.5,185.0,2820.0
+9703,Tumaini Medical Clinic (Kilindini),Medical Clinic,Private Enterprise (Institution),Mombasa,Changamwe,Changamwe,Changamwe,Changamwe,CHANGAMWE,Mombasa,-4.02552,39.61199,Changamwe,2021.0,34.9,175.0,2750.0
+9736,Tuonane VCT,VCT Centre (Stand-Alone),Non-Governmental Organizations,Mombasa,Mvita,Island,Mvita,Old Town,MVITA,Kibokoni,-4.0609,39.6766,,,,,
+9808,Umoja Medical Clinic- Bombolulu,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Kongowea,-4.02586,39.69784,Kisauni,2023.0,41.5,210.0,3010.0
+9808,Umoja Medical Clinic- Bombolulu,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Kongowea,-4.02586,39.69784,Kisauni,2022.0,39.8,200.0,2950.0
+9808,Umoja Medical Clinic- Bombolulu,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Kisauni,Kisauni,Kongowea,Bombolulu,KISAUNI,Kongowea,-4.02586,39.69784,Kisauni,2021.0,37.2,190.0,2890.0
+9835,University of Nairobi Staff Students Clinic,Medical Clinic,Parastatal,Mombasa,Mvita,Island,Ganjoni,Ganjoni,MVITA,Majengo Market,-4.06091,39.66521,,,,,
+9874,Utange Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Utange,KISAUNI,Shanzu - Mombasa,-3.97046,39.72137,Kisauni,2023.0,41.5,210.0,3010.0
+9874,Utange Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Utange,KISAUNI,Shanzu - Mombasa,-3.97046,39.72137,Kisauni,2022.0,39.8,200.0,2950.0
+9874,Utange Dispensary,Dispensary,Local Authority,Mombasa,Kisauni,Kisauni,Bamburi,Utange,KISAUNI,Shanzu - Mombasa,-3.97046,39.72137,Kisauni,2021.0,37.2,190.0,2890.0
+9938,Vikwatani Community Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.00531,39.68592,Kisauni,2023.0,41.5,210.0,3010.0
+9938,Vikwatani Community Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.00531,39.68592,Kisauni,2022.0,39.8,200.0,2950.0
+9938,Vikwatani Community Medical Clinic,Medical Clinic,Private Practice - Nurse / Midwife,Mombasa,Kisauni,Kisauni,Kisauni,Junda,KISAUNI,Mombasa,-4.00531,39.68592,Kisauni,2021.0,37.2,190.0,2890.0
+9984,Wahome Health Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Jomvu,Jomvu, ,CHANGAMWE,Mombasa,-3.59855,39.36584,Changamwe,2023.0,38.7,195.0,2890.0
+9984,Wahome Health Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Jomvu,Jomvu, ,CHANGAMWE,Mombasa,-3.59855,39.36584,Changamwe,2022.0,36.5,185.0,2820.0
+9984,Wahome Health Clinic,Medical Clinic,Private Practice - Clinical Officer,Mombasa,Changamwe,Jomvu,Jomvu, ,CHANGAMWE,Mombasa,-3.59855,39.36584,Changamwe,2021.0,34.9,175.0,2750.0
